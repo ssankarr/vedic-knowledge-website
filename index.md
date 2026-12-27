@@ -5,6 +5,10 @@ title: Vedic Knowledge Library
 
 # Vedic Knowledge Library
 
+## 🌌 [Explore the Interactive Universe Map](universe.html)
+
+70 figures, texts and teachings, 211 verse-cited connections — animated, searchable, clickable.
+
 Sourced, chapter-and-verse study notes on the Bhagavad Gita, Upanishads, Vedas and Puranas. Traditional interpretations are labelled as such; sources are cited and uncertainty flagged.
 
 
