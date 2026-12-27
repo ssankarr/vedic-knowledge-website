@@ -1,0 +1,2223 @@
+{
+  "nodes": [
+    {
+      "deck": "Vedas",
+      "id": "agni",
+      "kind": "deity",
+      "lenses": [],
+      "name": "Agni",
+      "sanskrit": "अग्नि",
+      "sources": [
+        "RIG_VEDA.md §5.1 and §7.1",
+        "SAMA_VEDA.md §1 Overview and §2.1"
+      ],
+      "summary": "The fire god, first in the Rig Veda in every sense: his name is the first word of the collection (1.1.1), he comes first in every family book, and about 200 hymns address him as the sacrificial fire, messenger, and priest of the gods. In the Sama Veda he is the first of the three gods of the Purvarchika, with the Agneya Kanda (SV 1-114) devoted to him."
+    },
+    {
+      "deck": "Itihasas",
+      "id": "arjuna",
+      "kind": "hero",
+      "lenses": [],
+      "name": "Arjuna",
+      "sanskrit": "अर्जुन",
+      "sources": [
+        "MAHABHARATA.md §3.5",
+        "MAHABHARATA.md §3.6"
+      ],
+      "summary": "The greatest Pandava warrior, who put down his bow on the first morning of Kurukshetra and received Krishna's teaching, the Gita; he later killed Karna in single combat and bears the monkey banner, Kapidhvaja."
+    },
+    {
+      "deck": "Vedas",
+      "id": "atharvaveda",
+      "kind": "text",
+      "lenses": [],
+      "name": "Atharva Veda",
+      "sanskrit": "अथर्ववेद",
+      "sources": [
+        "ATHARVA_VEDA.md §1 Overview and §4"
+      ],
+      "summary": "The fourth Veda, recognised later than the other three: 20 kandas, about 730 hymns and 5,977 mantras in the Saunaka recension, covering healing, home, protection and kingship, with great philosophical hymns to Earth (12.1) and Time (19.53-54). Its priest is the Brahman, and its principal Upanishads are Prashna, Mundaka and Mandukya."
+    },
+    {
+      "deck": "Puranas",
+      "id": "balarama",
+      "kind": "deity",
+      "lenses": [
+        "Vaishnava"
+      ],
+      "name": "Balarama",
+      "sanskrit": "बलराम",
+      "sources": [
+        "BHAGAVATA.md §5.1",
+        "MAHABHARATA.md §2",
+        "DASHAVATARA.md §3"
+      ],
+      "summary": "The seventh child of Devaki, transferred to Rohini's womb so Kamsa could not kill him; he departed the world in the Mausala Parva, and Jayadeva's list places him ninth among the descents instead of the Buddha."
+    },
+    {
+      "deck": "Gita",
+      "id": "bhagavad-gita",
+      "kind": "text",
+      "lenses": [],
+      "name": "Bhagavad Gita",
+      "sanskrit": "भगवद्गीता",
+      "sources": [
+        "MAHABHARATA.md §3.5"
+      ],
+      "summary": "Krishna's teaching to Arjuna in eighteen chapters and 700 verses, spoken on the first morning of the Kurukshetra war before a weapon was raised; it sits as chapters 25–42 of Bhishma Parva inside the Mahabharata."
+    },
+    {
+      "deck": "Puranas",
+      "id": "bhagavata-purana",
+      "kind": "text",
+      "lenses": [
+        "Vaishnava"
+      ],
+      "name": "Bhagavata Purana",
+      "sanskrit": "श्रीमद्भागवतपुराणम्",
+      "sources": [
+        "BHAGAVATA.md §1–2"
+      ],
+      "summary": "The Purana of devotion in twelve skandhas, narrated by Shuka to the dying King Parikshit and retold by Suta to the sages at Naimisharanya; its heart is the life of Krishna in Book 10."
+    },
+    {
+      "deck": "Itihasas",
+      "id": "bhima",
+      "kind": "hero",
+      "lenses": [],
+      "name": "Bhima",
+      "sanskrit": "भीम",
+      "sources": [
+        "MAHABHARATA.md §3.3",
+        "MAHABHARATA.md §3.6"
+      ],
+      "summary": "The strongest Pandava, son of Vayu; he could not move Hanuman's tail in the forest and was blessed by his elder brother, and he killed Duryodhana in the mace duel by striking below the belt."
+    },
+    {
+      "deck": "Itihasas",
+      "id": "bhishma",
+      "kind": "hero",
+      "lenses": [],
+      "name": "Bhishma",
+      "sanskrit": "भीष्म",
+      "sources": [
+        "MAHABHARATA.md §3.5",
+        "MAHABHARATA.md §3.8"
+      ],
+      "summary": "The Kuru grandsire who fell on a bed of arrows on the tenth day of battle and lay there to teach Yudhishthira kingship and liberation through the Shanti and Anushasana Parvas, including the Vishnu Sahasranama."
+    },
+    {
+      "deck": "Puranas",
+      "id": "brahma",
+      "kind": "deity",
+      "lenses": [],
+      "name": "Brahma",
+      "sanskrit": "ब्रह्मा",
+      "sources": [
+        "RAMAYANA.md §3.1",
+        "DASHAVATARA.md §2 Stop 0"
+      ],
+      "summary": "The creator, distinct from Vishnu the preserver and Shiva the destroyer; he told Valmiki that the verse born of his grief over the slain krauñca bird was the metre of the Ramayana."
+    },
+    {
+      "deck": "Puranas",
+      "id": "buddha",
+      "kind": "deity",
+      "lenses": [],
+      "name": "Buddha",
+      "sanskrit": "बुद्ध",
+      "sources": [
+        "DASHAVATARA.md §2 Stop 9",
+        "DASHAVATARA.md §3"
+      ],
+      "summary": "Ninth in the common modern list of descents, seen by the Puranas as compassion come down to turn the world from empty ritual and animal sacrifice toward non-violence; Buddhists do not accept the Puranic claim, and the file records the disagreement."
+    },
+    {
+      "deck": "Jyotisha",
+      "id": "budha",
+      "kind": "graha",
+      "lenses": [],
+      "name": "Budha",
+      "sanskrit": "बुध",
+      "sources": [
+        "FOUNDATIONS.md §6",
+        "SIVA_CHART.md §3, §4.12 and §8.1"
+      ],
+      "summary": "Mercury, traditionally signifying speech, learning, trade and wit. In Siva's chart he is retrograde in Virgo in the 12th house, almost exactly at his traditional deepest exaltation, and his 17-year Vimshottari dasha ran from 28 Mar 2000 to 28 Mar 2017."
+    },
+    {
+      "deck": "Jyotisha",
+      "id": "chandra",
+      "kind": "graha",
+      "lenses": [],
+      "name": "Chandra",
+      "sanskrit": "चन्द्र",
+      "sources": [
+        "FOUNDATIONS.md §6",
+        "SIVA_CHART.md §3 and §9.2"
+      ],
+      "summary": "The Moon, the Earth's satellite among the nine grahas, traditionally signifying mind, mother and feeling. In Siva's chart the Moon is in Pisces (Meena) in the 6th house, and Saturn's transit over it marks the peak phase of Sade Sati (29 Mar 2025-3 Jun 2027)."
+    },
+    {
+      "deck": "Itihasas",
+      "id": "dasharatha",
+      "kind": "hero",
+      "lenses": [],
+      "name": "Dasharatha",
+      "sanskrit": "दशरथ",
+      "sources": [
+        "RAMAYANA.md §3.1–3.2"
+      ],
+      "summary": "King of Ayodhya and father of Rama and his three brothers; bound by two boons he had promised Kaikeyi, he sent Rama into exile and died of grief."
+    },
+    {
+      "deck": "Itihasas",
+      "id": "dhritarashtra",
+      "kind": "hero",
+      "lenses": [],
+      "name": "Dhritarashtra",
+      "sanskrit": "धृतराष्ट्र",
+      "sources": [
+        "MAHABHARATA.md §3.2",
+        "MAHABHARATA.md §2"
+      ],
+      "summary": "The blind Kuru king whose favouritism set the cousins' rivalry in motion; frightened by Draupadi's humiliation in the dice hall, he granted her boons, and after the war he retired to the forest and died in a fire."
+    },
+    {
+      "deck": "Puranas",
+      "id": "dhruva",
+      "kind": "hero",
+      "lenses": [
+        "Vaishnava"
+      ],
+      "name": "Dhruva",
+      "sanskrit": "ध्रुव",
+      "sources": [
+        "BHAGAVATA.md §4.2"
+      ],
+      "summary": "A five-year-old prince insulted by his stepmother, who went to the forest, was taught a mantra by Narada and prayed to Vishnu; the Lord gave him not a throne but a star, the fixed Pole Star."
+    },
+    {
+      "deck": "Itihasas",
+      "id": "draupadi",
+      "kind": "hero",
+      "lenses": [],
+      "name": "Draupadi",
+      "sanskrit": "द्रौपदी",
+      "sources": [
+        "MAHABHARATA.md §3.2",
+        "MAHABHARATA.md §3.3"
+      ],
+      "summary": "Wife of the five Pandavas, dragged into the assembly hall after the dice game, where she asked whether a husband who had lost himself could still stake her; a lotus she saw in exile sent Bhima to his meeting with Hanuman."
+    },
+    {
+      "deck": "Itihasas",
+      "id": "drona",
+      "kind": "hero",
+      "lenses": [],
+      "name": "Drona",
+      "sanskrit": "द्रोण",
+      "sources": [
+        "MAHABHARATA.md §3.6",
+        "DASHAVATARA.md §2 Stop 6"
+      ],
+      "summary": "Teacher of the Kuru princes and commander of the Kaurava army, taught by Parashurama; he was killed after Yudhishthira's half-truth that Ashvatthama was dead."
+    },
+    {
+      "deck": "Itihasas",
+      "id": "duryodhana",
+      "kind": "hero",
+      "lenses": [],
+      "name": "Duryodhana",
+      "sanskrit": "दुर्योधन",
+      "sources": [
+        "MAHABHARATA.md §3.4",
+        "MAHABHARATA.md §3.6"
+      ],
+      "summary": "Leader of the hundred Kauravas who refused Krishna's peace mission even for five villages, saying he would not give land enough for a needle; he died in the mace duel with Bhima, naming the Pandavas' broken rules."
+    },
+    {
+      "deck": "Itihasas",
+      "id": "gandhari",
+      "kind": "hero",
+      "lenses": [],
+      "name": "Gandhari",
+      "sanskrit": "गान्धारी",
+      "sources": [
+        "MAHABHARATA.md §3.7"
+      ],
+      "summary": "The Kuru queen who blindfolded herself for life to share her husband's blindness; walking the field of the dead after the war, she cursed Krishna that his own Yadava clan would destroy itself."
+    },
+    {
+      "deck": "Puranas",
+      "id": "garuda",
+      "kind": "deity",
+      "lenses": [
+        "Vaishnava"
+      ],
+      "name": "Garuda",
+      "sanskrit": "गरुड",
+      "sources": [
+        "MAHABHARATA.md §3.1",
+        "GARUDA.md §1",
+        "GARUDA.md §3.1"
+      ],
+      "summary": "The great eagle, Vishnu's vehicle, who fetched the amrita to free his mother Vinata from Kadru's slavery and never drank a drop; in the Garuda Purana he asks Vishnu what happens to a soul after death."
+    },
+    {
+      "deck": "Puranas",
+      "id": "garuda-purana",
+      "kind": "text",
+      "lenses": [
+        "Vaishnava"
+      ],
+      "name": "Garuda Purana",
+      "sanskrit": "गरुडपुराणम्",
+      "sources": [
+        "GARUDA.md §1–2"
+      ],
+      "summary": "The Purana told to Garuda, in two khandas: the Purva Khanda, an encyclopedia of life, and the Preta Kalpa, Vishnu's teaching to Garuda on death, the soul's journey and the rites for the dead."
+    },
+    {
+      "deck": "Jyotisha",
+      "id": "guru",
+      "kind": "graha",
+      "lenses": [],
+      "name": "Guru",
+      "sanskrit": "गुरु",
+      "sources": [
+        "FOUNDATIONS.md §6",
+        "SIVA_CHART.md §3 and §6"
+      ],
+      "summary": "Jupiter (Brihaspati), traditionally signifying wisdom, teachers, dharma, children and fortune. In Siva's chart he stands in Gemini in the 9th house, ruling the 3rd and 6th houses for a Libra Lagna."
+    },
+    {
+      "deck": "Itihasas",
+      "id": "hanuman",
+      "kind": "deity",
+      "lenses": [
+        "Vaishnava"
+      ],
+      "name": "Hanuman",
+      "sanskrit": "हनुमन्",
+      "sources": [
+        "RAMAYANA.md §3.5",
+        "MAHABHARATA.md §3.3"
+      ],
+      "summary": "The devotee who leapt the ocean, found Sita in Lanka and brought back her hair-jewel; in the Mahabharata he met his younger brother Bhima in the forest and promised to sit on Arjuna's chariot banner."
+    },
+    {
+      "deck": "Puranas",
+      "id": "hiranyakashipu",
+      "kind": "hero",
+      "lenses": [],
+      "name": "Hiranyakashipu",
+      "sanskrit": "हिरण्यकशिपु",
+      "sources": [
+        "BHAGAVATA.md §4.3",
+        "DASHAVATARA.md §2 Stop 4"
+      ],
+      "summary": "The asura king who won a boon that he could be killed by neither man nor beast, inside nor outside, by day nor by night, by any weapon, and tried to kill his own son Prahlada for loving Vishnu; Narasimha killed him from the pillar."
+    },
+    {
+      "deck": "Vedas",
+      "id": "indra",
+      "kind": "deity",
+      "lenses": [],
+      "name": "Indra",
+      "sanskrit": "इन्द्र",
+      "sources": [
+        "MAHABHARATA.md §3.1",
+        "BHAGAVATA.md §5.2"
+      ],
+      "summary": "King of the gods, who struck Garuda with the vajra and then made a pact over the amrita, taking it back to heaven; his storm over Vraja was sheltered against when Krishna lifted Govardhana hill."
+    },
+    {
+      "deck": "Upanishads",
+      "id": "janaka",
+      "kind": "hero",
+      "lenses": [],
+      "name": "Janaka",
+      "sanskrit": "जनक",
+      "sources": [
+        "BRIHADARANYAKA.md 3.1",
+        "BRIHADARANYAKA.md 4.1-4.2"
+      ],
+      "summary": "King of Videha who held the great sacrifice and debate at which Yajnavalkya took the thousand cows, and who questioned Yajnavalkya about the Self as light, and about dreams, deep sleep and death."
+    },
+    {
+      "deck": "Itihasas",
+      "id": "kadru",
+      "kind": "hero",
+      "lenses": [],
+      "name": "Kadru",
+      "sanskrit": "कद्रू",
+      "sources": [
+        "MAHABHARATA.md §3.1"
+      ],
+      "summary": "Mother of the serpents, who cheated in the wager over the horse's tail and enslaved Vinata, setting the price of her freedom as the amrita; her serpent children licked the kusha grass and split their tongues."
+    },
+    {
+      "deck": "Puranas",
+      "id": "kalki",
+      "kind": "deity",
+      "lenses": [
+        "Vaishnava"
+      ],
+      "name": "Kalki",
+      "sanskrit": "कल्कि",
+      "sources": [
+        "DASHAVATARA.md §2 Stop 10"
+      ],
+      "summary": "The rider on a white horse who is still to come, closing the dark age at the end of Kali Yuga and opening a new one; the tradition gives no date for his coming."
+    },
+    {
+      "deck": "Puranas",
+      "id": "kamsa",
+      "kind": "hero",
+      "lenses": [],
+      "name": "Kamsa",
+      "sanskrit": "कंस",
+      "sources": [
+        "BHAGAVATA.md §5.1",
+        "BHAGAVATA.md §5.3"
+      ],
+      "summary": "Tyrant king of Mathura who, warned that Devaki's eighth child would kill him, imprisoned her and Vasudeva and killed their first six children; Krishna killed him in Mathura (Book 10, ch. 44)."
+    },
+    {
+      "deck": "Puranas",
+      "id": "kapila",
+      "kind": "sage",
+      "lenses": [],
+      "name": "Kapila",
+      "sanskrit": "कपिल",
+      "sources": [
+        "BHAGAVATA.md §4.1",
+        "DASHAVATARA.md §3"
+      ],
+      "summary": "Counted as an incarnation of Vishnu and founder of Samkhya, who taught his mother Devahuti the path to liberation in Book 3, presenting devotion as the swiftest path."
+    },
+    {
+      "deck": "Itihasas",
+      "id": "karna",
+      "kind": "hero",
+      "lenses": [],
+      "name": "Karna",
+      "sanskrit": "कर्ण",
+      "sources": [
+        "MAHABHARATA.md §3.6",
+        "DASHAVATARA.md §2 Stop 6"
+      ],
+      "summary": "The greatest warrior on the Kaurava side, taught by Parashurama and called the most generous man in the poem; he was killed by Arjuna while his chariot wheel was stuck in the mud."
+    },
+    {
+      "deck": "Jyotisha",
+      "id": "ketu",
+      "kind": "graha",
+      "lenses": [],
+      "name": "Ketu",
+      "sanskrit": "केतु",
+      "sources": [
+        "FOUNDATIONS.md §6",
+        "SIVA_CHART.md §3 and §8.1"
+      ],
+      "summary": "The south (descending) lunar node, a mathematical point rather than a body, counted among the nine grahas as a shadow planet and always exactly 180 degrees from Rahu. In Siva's chart he stands in Leo in the 11th house with the Sun, and his 7-year Vimshottari dasha ran from 28 Mar 2017 to 27 Mar 2024."
+    },
+    {
+      "deck": "Puranas",
+      "id": "krishna",
+      "kind": "deity",
+      "lenses": [
+        "Vaishnava"
+      ],
+      "name": "Krishna",
+      "sanskrit": "कृष्ण",
+      "sources": [
+        "BHAGAVATA.md §5",
+        "MAHABHARATA.md §3.5",
+        "DASHAVATARA.md §2 Stop 8; §3"
+      ],
+      "summary": "Born at midnight in Kamsa's prison, raised in Vraja, later king of Dvaraka; he killed Kamsa, drove Arjuna's chariot and taught the Gita, and the Bhagavata calls him the Lord himself rather than merely one descent."
+    },
+    {
+      "deck": "Puranas",
+      "id": "kurma",
+      "kind": "deity",
+      "lenses": [
+        "Vaishnava"
+      ],
+      "name": "Kurma",
+      "sanskrit": "कूर्म",
+      "sources": [
+        "DASHAVATARA.md §2 Stop 2",
+        "BHAGAVATA.md §3"
+      ],
+      "summary": "The vast tortoise who held Mount Mandara on his back as the churning rod while gods and demons churned the ocean of milk for the nectar of immortality."
+    },
+    {
+      "deck": "Itihasas",
+      "id": "lakshmana",
+      "kind": "hero",
+      "lenses": [
+        "Vaishnava"
+      ],
+      "name": "Lakshmana",
+      "sanskrit": "लक्ष्मण",
+      "sources": [
+        "RAMAYANA.md §3.1–3.2",
+        "RAMAYANA.md §3.6"
+      ],
+      "summary": "Rama's younger brother, who insisted on sharing the fourteen-year exile and was lured away by the golden deer; he fell in battle and was revived by the herb Hanuman carried back, mountain and all."
+    },
+    {
+      "deck": "Itihasas",
+      "id": "mahabharata",
+      "kind": "text",
+      "lenses": [],
+      "name": "Mahabharata",
+      "sanskrit": "महाभारतम्",
+      "sources": [
+        "MAHABHARATA.md §1–2"
+      ],
+      "summary": "The great epic of the Bharata line, over 100,000 shlokas in eighteen parvas, traditionally by Vyasa; it tells the Kurukshetra war between the Pandavas and Kauravas and holds the Gita at its centre."
+    },
+    {
+      "deck": "Jyotisha",
+      "id": "mangala",
+      "kind": "graha",
+      "lenses": [],
+      "name": "Mangala",
+      "sanskrit": "मङ्गल",
+      "sources": [
+        "FOUNDATIONS.md §6",
+        "SIVA_CHART.md §3 and §6"
+      ],
+      "summary": "Mars, traditionally signifying energy, courage, drive and conflict. In Siva's chart he stands in Virgo in the 12th house with Mercury, ruling the 2nd and 7th houses for a Libra Lagna."
+    },
+    {
+      "deck": "Puranas",
+      "id": "matsya",
+      "kind": "deity",
+      "lenses": [
+        "Vaishnava"
+      ],
+      "name": "Matsya",
+      "sanskrit": "मत्स्य",
+      "sources": [
+        "DASHAVATARA.md §2 Stop 1",
+        "BHAGAVATA.md §3"
+      ],
+      "summary": "The fish who grew from a cupped handful of water, warned King Satyavrata of the flood in seven days and towed his boat with the seven rishis and the Vedas aboard, killing the demon Hayagriva who had stolen the Vedas."
+    },
+    {
+      "deck": "Upanishads",
+      "id": "nachiketa",
+      "kind": "hero",
+      "lenses": [],
+      "name": "Nachiketa",
+      "sanskrit": "नचिकेतस्",
+      "sources": [
+        "KATHA.md 1.1.1-1.1.29",
+        "KATHA.md 1.2.1-1.2.20"
+      ],
+      "summary": "The boy given to Death by his angry father who waited three nights unfed in Yama's house, refused Yama's offers of wealth, kingdoms and long life, and asked what happens to a man after death, receiving Yama's teaching on the good and the pleasant, Om, and the unborn Self."
+    },
+    {
+      "deck": "Puranas",
+      "id": "narada",
+      "kind": "sage",
+      "lenses": [],
+      "name": "Narada",
+      "sanskrit": "नारद",
+      "sources": [
+        "RAMAYANA.md §3.1",
+        "BHAGAVATA.md §2.1",
+        "BHAGAVATA.md §4.2",
+        "DASHAVATARA.md §3"
+      ],
+      "summary": "The sage who answered Valmiki's opening question by naming Rama, who told Vyasa that his work lacked a song of the Lord's glories, and who taught the child Dhruva a mantra and meditation on Vishnu."
+    },
+    {
+      "deck": "Puranas",
+      "id": "narasimha",
+      "kind": "deity",
+      "lenses": [
+        "Vaishnava"
+      ],
+      "name": "Narasimha",
+      "sanskrit": "नृसिंह",
+      "sources": [
+        "BHAGAVATA.md §4.3",
+        "DASHAVATARA.md §2 Stop 4"
+      ],
+      "summary": "The man-lion who burst from the pillar at twilight, on the threshold, on Hiranyakashipu's lap and with claws, fulfilling every clause of the boon by going between them all, and saved Prahlada."
+    },
+    {
+      "deck": "Puranas",
+      "id": "parashurama",
+      "kind": "sage",
+      "lenses": [
+        "Vaishnava"
+      ],
+      "name": "Parashurama",
+      "sanskrit": "परशुराम",
+      "sources": [
+        "DASHAVATARA.md §2 Stop 6"
+      ],
+      "summary": "The Brahmin who carries an axe, who punished the corrupt kings twenty-one times over, the tradition says, to clear the earth of arrogant rulers; he taught Bhishma, Drona and Karna."
+    },
+    {
+      "deck": "Puranas",
+      "id": "prahlada",
+      "kind": "hero",
+      "lenses": [
+        "Vaishnava"
+      ],
+      "name": "Prahlada",
+      "sanskrit": "प्रह्लाद",
+      "sources": [
+        "BHAGAVATA.md §4.3",
+        "DASHAVATARA.md §2 Stop 4"
+      ],
+      "summary": "The five-year-old son of Hiranyakashipu who kept repeating Vishnu's name despite his father's attempts to kill him; he spoke the nine forms of devotion and was saved by Narasimha."
+    },
+    {
+      "deck": "Jyotisha",
+      "id": "rahu",
+      "kind": "graha",
+      "lenses": [],
+      "name": "Rahu",
+      "sanskrit": "राहु",
+      "sources": [
+        "FOUNDATIONS.md §6",
+        "SIVA_CHART.md §3 and §5"
+      ],
+      "summary": "The north (ascending) lunar node, a mathematical point rather than a body, counted among the nine grahas as a shadow planet and always exactly 180 degrees from Ketu. In myth the asura head cut off by Vishnu after drinking the nectar; in Siva's chart he stands in Aquarius in the 5th house."
+    },
+    {
+      "deck": "Itihasas",
+      "id": "rama",
+      "kind": "hero",
+      "lenses": [
+        "Vaishnava"
+      ],
+      "name": "Rama",
+      "sanskrit": "राम",
+      "sources": [
+        "RAMAYANA.md §1",
+        "RAMAYANA.md §3.3",
+        "DASHAVATARA.md §2 Stop 7"
+      ],
+      "summary": "Prince of Ayodhya and seventh avatara of Vishnu, described as dharma embodied; he accepted fourteen years of exile, rescued Sita from Ravana and returned to rule Ayodhya."
+    },
+    {
+      "deck": "Itihasas",
+      "id": "ramayana",
+      "kind": "text",
+      "lenses": [],
+      "name": "Ramayana",
+      "sanskrit": "रामायणम्",
+      "sources": [
+        "RAMAYANA.md §1–2"
+      ],
+      "summary": "Valmiki's first poem, about 24,000 shlokas in seven kandas, telling the life of Rama as dharma made visible, from his birth and exile to the war with Ravana and his departure."
+    },
+    {
+      "deck": "Itihasas",
+      "id": "ravana",
+      "kind": "hero",
+      "lenses": [],
+      "name": "Ravana",
+      "sanskrit": "रावण",
+      "sources": [
+        "RAMAYANA.md §3.3",
+        "RAMAYANA.md §3.6",
+        "RAMAYANA.md §7"
+      ],
+      "summary": "Demon king of Lanka, a Vedic scholar and devotee of Shiva, who abducted Sita in the guise of a mendicant and was killed by Rama after a great war."
+    },
+    {
+      "deck": "Vedas",
+      "id": "rigveda",
+      "kind": "text",
+      "lenses": [],
+      "name": "Rig Veda",
+      "sanskrit": "ऋग्वेद",
+      "sources": [
+        "RIG_VEDA.md §1 Overview and §2"
+      ],
+      "summary": "The oldest of the four Vedas and the oldest known Vedic Sanskrit text: 10 mandalas, 1,028 suktas and 10,552 mantras in the Sakala recension, hymns of praise to the devas recited by the Hotr priest. The other Vedas draw on it, and it begins with Agni and ends with a prayer for unity."
+    },
+    {
+      "deck": "Vedas",
+      "id": "samaveda",
+      "kind": "text",
+      "lenses": [],
+      "name": "Sama Veda",
+      "sanskrit": "सामवेद",
+      "sources": [
+        "SAMA_VEDA.md §1 Overview and §2.1"
+      ],
+      "summary": "The Veda of chant: 1,875 verses in the Kauthuma recension (1,549 unique), almost all drawn from the Rig Veda and set to melody for singing at the Soma sacrifice by the Udgatr priest. Its three gods are Agni, Indra and Soma Pavamana, and its Upanishads are Chandogya and Kena."
+    },
+    {
+      "deck": "Itihasas",
+      "id": "sanjaya",
+      "kind": "hero",
+      "lenses": [],
+      "name": "Sanjaya",
+      "sanskrit": "संजय",
+      "sources": [
+        "Not mentioned in the five files read (RAMAYANA.md, BHAGAVATA.md, GARUDA.md, MAHABHARATA.md, DASHAVATARA.md)"
+      ],
+      "summary": "No description of Sanjaya appears in the five files read; he is included as a required node with no stated relationship to any other node."
+    },
+    {
+      "deck": "Jyotisha",
+      "id": "shani",
+      "kind": "graha",
+      "lenses": [],
+      "name": "Shani",
+      "sanskrit": "शनि",
+      "sources": [
+        "FOUNDATIONS.md §6",
+        "SIVA_CHART.md §3, §5 and §9"
+      ],
+      "summary": "Saturn, traditionally signifying discipline, delay, endurance and limits. In Siva's chart he is the yogakaraka for a Libra Lagna (ruling the 4th and 5th houses), placed in the 3rd house, and his transit over the natal Moon is the peak of Sade Sati."
+    },
+    {
+      "deck": "Puranas",
+      "id": "shiva",
+      "kind": "deity",
+      "lenses": [
+        "Shaiva"
+      ],
+      "name": "Shiva",
+      "sanskrit": "शिव",
+      "sources": [
+        "RAMAYANA.md §3.1",
+        "RAMAYANA.md §7",
+        "DASHAVATARA.md §2 Stop 2",
+        "GARUDA.md §2"
+      ],
+      "summary": "The destroyer, whose bow Rama broke at Mithila and whom Ravana worshipped; he swallowed the halahala poison at the churning of the ocean, and one strand of the Garuda Purana frames Vishnu as explaining death to him."
+    },
+    {
+      "deck": "Jyotisha",
+      "id": "shukra",
+      "kind": "graha",
+      "lenses": [],
+      "name": "Shukra",
+      "sanskrit": "शुक्र",
+      "sources": [
+        "FOUNDATIONS.md §6",
+        "SIVA_CHART.md §3, §4.1 and §8.2"
+      ],
+      "summary": "Venus, traditionally signifying love, beauty, comfort, partnership and the arts. In Siva's chart he is the Lagna lord, sitting in the Lagna in his own sign Libra, and his 20-year Mahadasha runs from 27 Mar 2024 to 27 Mar 2044."
+    },
+    {
+      "deck": "Upanishads",
+      "id": "shvetaketu",
+      "kind": "sage",
+      "lenses": [],
+      "name": "Shvetaketu",
+      "sanskrit": "श्वेतकेतु",
+      "sources": [
+        "CHANDOGYA.md 6.1-6.16",
+        "CHANDOGYA.md 5.3-5.6",
+        "BRIHADARANYAKA.md 6.2"
+      ],
+      "summary": "Son and pupil of Uddalaka who returned home proud after twelve years of study, was taught by his father that by knowing one thing all is known, and was questioned by King Pravahana on the five fires and the two paths after death, which neither he nor his father could answer."
+    },
+    {
+      "deck": "Itihasas",
+      "id": "sita",
+      "kind": "hero",
+      "lenses": [
+        "Vaishnava"
+      ],
+      "name": "Sita",
+      "sanskrit": "सीता",
+      "sources": [
+        "RAMAYANA.md §3.1",
+        "RAMAYANA.md §3.3",
+        "RAMAYANA.md §3.6–3.7"
+      ],
+      "summary": "Rama's wife, who chose exile with him, was abducted by Ravana and held in Lanka, passed the fire ordeal on her return, and in the last book returned to the earth, her mother."
+    },
+    {
+      "deck": "Vedas",
+      "id": "soma",
+      "kind": "deity",
+      "lenses": [],
+      "name": "Soma",
+      "sanskrit": "सोम",
+      "sources": [
+        "RIG_VEDA.md §2.2 and §5.7",
+        "SAMA_VEDA.md §1 Overview and §2.1"
+      ],
+      "summary": "The sacred plant, its pressed juice, and the god of that juice; the whole of Rig Veda Mandala 9 (114 hymns) is addressed to Soma Pavamana, the purifying Soma. In the Sama Veda he is the third god of the Purvarchika, with the Pavamana Kanda (SV 467-585) sung while the Soma is being pressed."
+    },
+    {
+      "deck": "Jyotisha",
+      "id": "surya",
+      "kind": "graha",
+      "lenses": [],
+      "name": "Surya",
+      "sanskrit": "सूर्य",
+      "sources": [
+        "FOUNDATIONS.md §6",
+        "RIG_VEDA.md §5.4",
+        "YAJUR_VEDA.md §2",
+        "SIVA_CHART.md §3"
+      ],
+      "summary": "The Sun, a star among the nine grahas, traditionally signifying soul, father, authority and vitality; the Rig Veda addresses about 35 hymns to him. In Siva's chart he stands in Leo in the 11th house, and in tradition he revealed the White Yajur Veda to Yajnavalkya."
+    },
+    {
+      "deck": "Upanishads",
+      "id": "uddalaka",
+      "kind": "sage",
+      "lenses": [],
+      "name": "Uddalaka",
+      "sanskrit": "उद्दालक",
+      "sources": [
+        "CHANDOGYA.md 6.1-6.16",
+        "KATHA.md 1.1.1-1.1.6"
+      ],
+      "summary": "Uddalaka Aruni, father and teacher of Shvetaketu, who taught his son 'You are That' through the examples of clay, honey, rivers, the banyan seed and salt in water; in the Katha Upanishad he is also named as Vajasravasa, the father of Nachiketa."
+    },
+    {
+      "deck": "Puranas",
+      "id": "vamana",
+      "kind": "deity",
+      "lenses": [
+        "Vaishnava"
+      ],
+      "name": "Vamana",
+      "sanskrit": "वामन",
+      "sources": [
+        "DASHAVATARA.md §2 Stop 5",
+        "BHAGAVATA.md §3"
+      ],
+      "summary": "The dwarf Brahmin boy who asked King Bali for three steps of land, then grew until one step covered the earth and the second the heavens, placing his foot on Bali's offered head."
+    },
+    {
+      "deck": "Puranas",
+      "id": "varaha",
+      "kind": "deity",
+      "lenses": [
+        "Vaishnava"
+      ],
+      "name": "Varaha",
+      "sanskrit": "वराह",
+      "sources": [
+        "DASHAVATARA.md §2 Stop 3",
+        "BHAGAVATA.md §3"
+      ],
+      "summary": "The great boar who dived to the ocean floor, lifted the earth back up on his tusks after Hiranyaksha dragged her down, and killed the demon in a duel lasting a thousand years."
+    },
+    {
+      "deck": "Vedas",
+      "id": "varuna",
+      "kind": "deity",
+      "lenses": [],
+      "name": "Varuna",
+      "sanskrit": "वरुण",
+      "sources": [
+        "RIG_VEDA.md §5.3",
+        "ATHARVA_VEDA.md §5.3 and §6.3"
+      ],
+      "summary": "God of rta, the cosmic and moral order, who sees all deeds; his great confession hymns in Rig Veda Mandala 7 (7.86-7.89) are the Rig Veda's deepest treatment of guilt and forgiveness. The Atharva Veda's hymn 4.16 celebrates his thousand-eyed watchers, who know even what two people whisper together."
+    },
+    {
+      "deck": "Vedas",
+      "id": "vayu",
+      "kind": "deity",
+      "lenses": [],
+      "name": "Vayu",
+      "sanskrit": "वायु",
+      "sources": [
+        "RIG_VEDA.md §7.3 (Purusha Sukta 10.90.13)",
+        "SAMA_VEDA.md §6.2 (Kena Upanishad story)"
+      ],
+      "summary": "The wind god; in the Purusha Sukta he is born from the breath of the cosmic Person, and in the Kena Upanishad story he cannot lift a blade of grass set before the mysterious yaksha, showing the limits of even a god before Brahman. Neither file names him as a principal deity of any one Veda."
+    },
+    {
+      "deck": "Itihasas",
+      "id": "vinata",
+      "kind": "hero",
+      "lenses": [],
+      "name": "Vinata",
+      "sanskrit": "विनता",
+      "sources": [
+        "MAHABHARATA.md §3.1"
+      ],
+      "summary": "Mother of the eagles Aruna and Garuda, who became Kadru's slave after losing a wager over the colour of the heavenly horse's tail, cheated by Kadru; Garuda's fetching of the amrita won her freedom."
+    },
+    {
+      "deck": "Puranas",
+      "id": "vishnu",
+      "kind": "deity",
+      "lenses": [
+        "Vaishnava"
+      ],
+      "name": "Vishnu",
+      "sanskrit": "विष्णु",
+      "sources": [
+        "BHAGAVATA.md §1",
+        "DASHAVATARA.md §2 Stop 0",
+        "GARUDA.md §1"
+      ],
+      "summary": "The preserver of the world, who descends whenever dharma declines; the Bhagavata presents him above all as Krishna, and the Garuda Purana is framed as his teaching to Garuda."
+    },
+    {
+      "deck": "Itihasas",
+      "id": "vishvamitra",
+      "kind": "sage",
+      "lenses": [],
+      "name": "Vishvamitra",
+      "sanskrit": "विश्वामित्र",
+      "sources": [
+        "RAMAYANA.md §2",
+        "RAMAYANA.md §3.1"
+      ],
+      "summary": "The sage under whom the young Rama and his brothers trained, killing Tataka and the demons who troubled the sages' sacrifices, before Rama broke Shiva's bow at Mithila."
+    },
+    {
+      "deck": "Itihasas",
+      "id": "vyasa",
+      "kind": "sage",
+      "lenses": [],
+      "name": "Vyasa",
+      "sanskrit": "व्यास",
+      "sources": [
+        "MAHABHARATA.md §1",
+        "BHAGAVATA.md §1–2.1"
+      ],
+      "summary": "Krishna Dvaipayana Vyasa, traditional author of the Mahabharata and the Bhagavata and grandfather of both warring Kuru families; in the Bhagavata, Narada told him his work lacked a song of the Lord's glories."
+    },
+    {
+      "deck": "Upanishads",
+      "id": "yajnavalkya",
+      "kind": "sage",
+      "lenses": [],
+      "name": "Yajnavalkya",
+      "sanskrit": "याज्ञवल्क्य",
+      "sources": [
+        "BRIHADARANYAKA.md 1.4.10",
+        "BRIHADARANYAKA.md 2.4",
+        "BRIHADARANYAKA.md 3.1-3.9",
+        "BRIHADARANYAKA.md 4.1-4.5"
+      ],
+      "summary": "The great sage of the Brihadaranyaka Upanishad who taught the Self as 'I am Brahman', the method of neti neti, and the inner controller, in dialogues at King Janaka's court and with his wife Maitreyi, and who taught about dreams, deep sleep and death."
+    },
+    {
+      "deck": "Vedas",
+      "id": "yajurveda",
+      "kind": "text",
+      "lenses": [],
+      "name": "Yajur Veda",
+      "sanskrit": "यजुर्वेद",
+      "sources": [
+        "YAJUR_VEDA.md §1 Overview and §2"
+      ],
+      "summary": "The Veda of the sacrificial formulas: the working manual of the sacrifice, spoken by the adhvaryu priest as he performs each act. It has two branches, the Shukla (White) Vajasaneyi Samhita and the Krishna (Black) Taittiriya Samhita, and six of the thirteen principal Upanishads belong to it."
+    },
+    {
+      "deck": "Upanishads",
+      "id": "yama",
+      "kind": "deity",
+      "lenses": [],
+      "name": "Yama",
+      "sanskrit": "यम",
+      "sources": [
+        "KATHA.md 1.1.7-1.1.29",
+        "KATHA.md 1.2.1-1.2.25",
+        "CHAPTER_10.md 10.29"
+      ],
+      "summary": "The lord of death who received Nachiketa in his house, granted him three boons, and taught him the Nachiketa fire, the choice between the good and the pleasant, Om, and the Self that is not born and does not die; in the Gita Krishna names him foremost among restrainers."
+    },
+    {
+      "deck": "Itihasas",
+      "id": "yudhishthira",
+      "kind": "hero",
+      "lenses": [],
+      "name": "Yudhishthira",
+      "sanskrit": "युधिष्ठिर",
+      "sources": [
+        "MAHABHARATA.md §3.2",
+        "MAHABHARATA.md §3.6",
+        "MAHABHARATA.md §3.9"
+      ],
+      "summary": "Eldest Pandava, famed for truth, who staked and lost his kingdom, brothers, himself and Draupadi at dice; he lied once, about Ashvatthama, and at heaven's gate refused to enter without the dog who followed him."
+    }
+  ],
+  "edges": [
+    {
+      "from": "agni",
+      "relation": "appears in",
+      "source": "RAMAYANA.md §3.6 (Yuddha 6.116–118)",
+      "to": "ramayana"
+    },
+    {
+      "from": "agni",
+      "relation": "is a principal deity of",
+      "source": "RIG_VEDA.md §5.1 and §7.1 (Rig Veda 1.1.1)",
+      "to": "rigveda"
+    },
+    {
+      "from": "agni",
+      "relation": "is a principal deity of",
+      "source": "SAMA_VEDA.md §1 Overview and §2.1 (Agneya Kanda, SV 1-114)",
+      "to": "samaveda"
+    },
+    {
+      "from": "agni",
+      "relation": "testified to the purity of",
+      "source": "RAMAYANA.md §3.6 (Yuddha 6.116–118)",
+      "to": "sita"
+    },
+    {
+      "from": "arjuna",
+      "relation": "appears in",
+      "source": "MAHABHARATA.md §3.5 (Bhishma Parva 6.25–42)",
+      "to": "bhagavad-gita"
+    },
+    {
+      "from": "arjuna",
+      "relation": "killed",
+      "source": "MAHABHARATA.md §3.6 (Karna Parva 8)",
+      "to": "karna"
+    },
+    {
+      "from": "arjuna",
+      "relation": "asked to drive his chariot between the armies",
+      "source": "CHAPTER_01.md 1.21-1.23",
+      "to": "krishna"
+    },
+    {
+      "from": "arjuna",
+      "relation": "asked to see the universal form of",
+      "source": "CHAPTER_11.md 11.3-11.4",
+      "to": "krishna"
+    },
+    {
+      "from": "arjuna",
+      "relation": "appears in",
+      "source": "MAHABHARATA.md §1",
+      "to": "mahabharata"
+    },
+    {
+      "from": "atharvaveda",
+      "relation": "adapts verses from, and its Book 20 is almost entirely borrowed from",
+      "source": "ATHARVA_VEDA.md §4 Structure (20 kandas table)",
+      "to": "rigveda"
+    },
+    {
+      "from": "balarama",
+      "relation": "appears in",
+      "source": "BHAGAVATA.md §5.1 (Book 10, ch. 1–4)",
+      "to": "bhagavata-purana"
+    },
+    {
+      "from": "balarama",
+      "relation": "is the elder brother of",
+      "source": "BHAGAVATA.md §5.1 (Book 10, ch. 1–4)",
+      "to": "krishna"
+    },
+    {
+      "from": "bhagavad-gita",
+      "relation": "appears in",
+      "source": "MAHABHARATA.md §3.5 (Bhishma Parva 6.25–42)",
+      "to": "mahabharata"
+    },
+    {
+      "from": "bhima",
+      "relation": "appears in",
+      "source": "CHAPTER_01.md 1.4",
+      "to": "bhagavad-gita"
+    },
+    {
+      "from": "bhima",
+      "relation": "killed",
+      "source": "MAHABHARATA.md §3.6 (Shalya Parva 9)",
+      "to": "duryodhana"
+    },
+    {
+      "from": "bhima",
+      "relation": "appears in",
+      "source": "MAHABHARATA.md §1",
+      "to": "mahabharata"
+    },
+    {
+      "from": "bhishma",
+      "relation": "appears in",
+      "source": "CHAPTER_01.md 1.8",
+      "to": "bhagavad-gita"
+    },
+    {
+      "from": "bhishma",
+      "relation": "appears in",
+      "source": "MAHABHARATA.md §1",
+      "to": "mahabharata"
+    },
+    {
+      "from": "bhishma",
+      "relation": "recited the thousand names of",
+      "source": "MAHABHARATA.md §3.8 (Anushasana 13.135 critical edition / 13.149 vulgate)",
+      "to": "vishnu"
+    },
+    {
+      "from": "bhishma",
+      "relation": "taught",
+      "source": "MAHABHARATA.md §3.8 (Shanti Parva 12; Anushasana Parva 13)",
+      "to": "yudhishthira"
+    },
+    {
+      "from": "brahma",
+      "relation": "appears in",
+      "source": "RAMAYANA.md §3.1 (Bala 1.2)",
+      "to": "ramayana"
+    },
+    {
+      "from": "buddha",
+      "relation": "appears in",
+      "source": "DASHAVATARA.md §2 Stop 9 (Bhagavata 1.3.24) (verse to confirm)",
+      "to": "bhagavata-purana"
+    },
+    {
+      "from": "budha",
+      "relation": "aspects",
+      "source": "SIVA_CHART.md §6 (Mercury in 12th aspects the 6th, where the Moon sits)",
+      "to": "chandra"
+    },
+    {
+      "from": "budha",
+      "relation": "was followed by in Siva's Vimshottari dasha",
+      "source": "SIVA_CHART.md §8.1 (Mercury 28 Mar 2000-28 Mar 2017, then Ketu)",
+      "to": "ketu"
+    },
+    {
+      "from": "chandra",
+      "relation": "aspects",
+      "source": "SIVA_CHART.md §6 (Moon in 6th aspects the 12th, where Mars and Mercury sit; Moon and Mercury aspect each other)",
+      "to": "budha"
+    },
+    {
+      "from": "chandra",
+      "relation": "aspects",
+      "source": "SIVA_CHART.md §6 (Moon in 6th aspects the 12th, where Mars and Mercury sit)",
+      "to": "mangala"
+    },
+    {
+      "from": "dasharatha",
+      "relation": "is the father of",
+      "source": "RAMAYANA.md §3.1–3.2 (Bala 1.18; Ayodhya 2.1–2.119)",
+      "to": "rama"
+    },
+    {
+      "from": "dasharatha",
+      "relation": "appears in",
+      "source": "RAMAYANA.md §3.2",
+      "to": "ramayana"
+    },
+    {
+      "from": "dhritarashtra",
+      "relation": "appears in",
+      "source": "CHAPTER_01.md 1.1",
+      "to": "bhagavad-gita"
+    },
+    {
+      "from": "dhritarashtra",
+      "relation": "granted boons to",
+      "source": "MAHABHARATA.md §3.2 (Sabha 2.58–68)",
+      "to": "draupadi"
+    },
+    {
+      "from": "dhritarashtra",
+      "relation": "appears in",
+      "source": "MAHABHARATA.md §1",
+      "to": "mahabharata"
+    },
+    {
+      "from": "dhritarashtra",
+      "relation": "asked",
+      "source": "CHAPTER_01.md 1.1",
+      "to": "sanjaya"
+    },
+    {
+      "from": "dhruva",
+      "relation": "appears in",
+      "source": "BHAGAVATA.md §4.2 (Book 4, ch. 8–12)",
+      "to": "bhagavata-purana"
+    },
+    {
+      "from": "dhruva",
+      "relation": "prayed to",
+      "source": "BHAGAVATA.md §4.2 (Book 4, ch. 8–12)",
+      "to": "vishnu"
+    },
+    {
+      "from": "draupadi",
+      "relation": "asked to fetch lotuses for",
+      "source": "MAHABHARATA.md §3.3 (Vana Parva 146)",
+      "to": "bhima"
+    },
+    {
+      "from": "draupadi",
+      "relation": "appears in",
+      "source": "MAHABHARATA.md §1",
+      "to": "mahabharata"
+    },
+    {
+      "from": "draupadi",
+      "relation": "questioned",
+      "source": "MAHABHARATA.md §3.2 (Sabha 2.67–68)",
+      "to": "yudhishthira"
+    },
+    {
+      "from": "drona",
+      "relation": "appears in",
+      "source": "CHAPTER_01.md 1.2",
+      "to": "bhagavad-gita"
+    },
+    {
+      "from": "drona",
+      "relation": "appears in",
+      "source": "MAHABHARATA.md §1",
+      "to": "mahabharata"
+    },
+    {
+      "from": "duryodhana",
+      "relation": "appears in",
+      "source": "CHAPTER_01.md 1.2",
+      "to": "bhagavad-gita"
+    },
+    {
+      "from": "duryodhana",
+      "relation": "went to his teacher",
+      "source": "CHAPTER_01.md 1.2",
+      "to": "drona"
+    },
+    {
+      "from": "duryodhana",
+      "relation": "refused",
+      "source": "MAHABHARATA.md §3.4 (Udyoga 5.70–72, 5.94)",
+      "to": "krishna"
+    },
+    {
+      "from": "duryodhana",
+      "relation": "appears in",
+      "source": "MAHABHARATA.md §1",
+      "to": "mahabharata"
+    },
+    {
+      "from": "gandhari",
+      "relation": "cursed",
+      "source": "MAHABHARATA.md §3.7 (Stri Parva 11)",
+      "to": "krishna"
+    },
+    {
+      "from": "gandhari",
+      "relation": "appears in",
+      "source": "MAHABHARATA.md §2",
+      "to": "mahabharata"
+    },
+    {
+      "from": "garuda",
+      "relation": "appears in",
+      "source": "GARUDA.md §1",
+      "to": "garuda-purana"
+    },
+    {
+      "from": "garuda",
+      "relation": "made a pact with",
+      "source": "MAHABHARATA.md §3.1 (Astika Parva; Adi Parva 30 / Ganguli Section XXXIV)",
+      "to": "indra"
+    },
+    {
+      "from": "garuda",
+      "relation": "appears in",
+      "source": "MAHABHARATA.md §3.1 (Astika Parva)",
+      "to": "mahabharata"
+    },
+    {
+      "from": "garuda",
+      "relation": "won the freedom of",
+      "source": "MAHABHARATA.md §3.1 (Astika Parva; Adi Parva 30 / Ganguli Section XXXIV)",
+      "to": "vinata"
+    },
+    {
+      "from": "garuda",
+      "relation": "asked about death",
+      "source": "GARUDA.md §3.1",
+      "to": "vishnu"
+    },
+    {
+      "from": "garuda",
+      "relation": "is the vehicle of",
+      "source": "MAHABHARATA.md §3.1 (Astika Parva; Adi Parva 30 / Ganguli Section XXXIV)",
+      "to": "vishnu"
+    },
+    {
+      "from": "garuda",
+      "relation": "was placed on the banner of",
+      "source": "MAHABHARATA.md §3.1 (Astika Parva; Adi Parva 30 / Ganguli Section XXXIV)",
+      "to": "vishnu"
+    },
+    {
+      "from": "guru",
+      "relation": "aspects",
+      "source": "SIVA_CHART.md §6 (Jupiter in 9th aspects the 5th, where Rahu sits)",
+      "to": "rahu"
+    },
+    {
+      "from": "guru",
+      "relation": "aspects",
+      "source": "SIVA_CHART.md §6 (Jupiter in 9th aspects the 3rd, where Saturn sits)",
+      "to": "shani"
+    },
+    {
+      "from": "guru",
+      "relation": "aspects",
+      "source": "SIVA_CHART.md §6 (Jupiter in 9th aspects the 1st, where Venus sits)",
+      "to": "shukra"
+    },
+    {
+      "from": "hanuman",
+      "relation": "sat on the banner of",
+      "source": "MAHABHARATA.md §3.3 (Vana Parva 146–150; Gita 1.20)",
+      "to": "arjuna"
+    },
+    {
+      "from": "hanuman",
+      "relation": "blessed",
+      "source": "MAHABHARATA.md §3.3 (Vana Parva 146–150)",
+      "to": "bhima"
+    },
+    {
+      "from": "hanuman",
+      "relation": "is the elder brother of",
+      "source": "MAHABHARATA.md §3.3 (Vana Parva 146–150)",
+      "to": "bhima"
+    },
+    {
+      "from": "hanuman",
+      "relation": "taught",
+      "source": "MAHABHARATA.md §3.3 (Vana Parva 146–150)",
+      "to": "bhima"
+    },
+    {
+      "from": "hanuman",
+      "relation": "appears in",
+      "source": "MAHABHARATA.md §3.3 (Vana Parva 146–150)",
+      "to": "mahabharata"
+    },
+    {
+      "from": "hanuman",
+      "relation": "brought news of Sita to",
+      "source": "RAMAYANA.md §3.5 (Sundara 5.33–36)",
+      "to": "rama"
+    },
+    {
+      "from": "hanuman",
+      "relation": "appears in",
+      "source": "RAMAYANA.md §3.5",
+      "to": "ramayana"
+    },
+    {
+      "from": "hanuman",
+      "relation": "found in Lanka",
+      "source": "RAMAYANA.md §3.5 (Sundara 5.33–36)",
+      "to": "sita"
+    },
+    {
+      "from": "hanuman",
+      "relation": "gave Rama's ring to",
+      "source": "RAMAYANA.md §3.5 (Sundara 5.33–36)",
+      "to": "sita"
+    },
+    {
+      "from": "hiranyakashipu",
+      "relation": "appears in",
+      "source": "BHAGAVATA.md §4.3 (Book 7)",
+      "to": "bhagavata-purana"
+    },
+    {
+      "from": "hiranyakashipu",
+      "relation": "is the father of",
+      "source": "BHAGAVATA.md §4.3 (Book 7)",
+      "to": "prahlada"
+    },
+    {
+      "from": "hiranyakashipu",
+      "relation": "tried to kill",
+      "source": "BHAGAVATA.md §4.3 (Book 7)",
+      "to": "prahlada"
+    },
+    {
+      "from": "indra",
+      "relation": "appears in",
+      "source": "BHAGAVATA.md §5.2 (Book 10, ch. 24–25)",
+      "to": "bhagavata-purana"
+    },
+    {
+      "from": "indra",
+      "relation": "struck with the vajra",
+      "source": "MAHABHARATA.md §3.1 (Astika Parva; Adi Parva 30 / Ganguli Section XXXIV)",
+      "to": "garuda"
+    },
+    {
+      "from": "indra",
+      "relation": "sent a storm against",
+      "source": "BHAGAVATA.md §5.2 (Book 10, ch. 24–25)",
+      "to": "krishna"
+    },
+    {
+      "from": "indra",
+      "relation": "appears in",
+      "source": "MAHABHARATA.md §3.1 (Astika Parva)",
+      "to": "mahabharata"
+    },
+    {
+      "from": "janaka",
+      "relation": "questioned",
+      "source": "BRIHADARANYAKA.md 4.1",
+      "to": "yajnavalkya"
+    },
+    {
+      "from": "janaka",
+      "relation": "was patron of",
+      "source": "BRIHADARANYAKA.md 3.1",
+      "to": "yajnavalkya"
+    },
+    {
+      "from": "kadru",
+      "relation": "appears in",
+      "source": "MAHABHARATA.md §3.1 (Astika Parva)",
+      "to": "mahabharata"
+    },
+    {
+      "from": "kadru",
+      "relation": "enslaved",
+      "source": "MAHABHARATA.md §3.1 (Astika Parva; Adi Parva 30 / Ganguli Section XXXIV)",
+      "to": "vinata"
+    },
+    {
+      "from": "kalki",
+      "relation": "appears in",
+      "source": "DASHAVATARA.md §2 Stop 10 (Bhagavata 12.2; 1.3.25) (verse to confirm)",
+      "to": "bhagavata-purana"
+    },
+    {
+      "from": "kamsa",
+      "relation": "appears in",
+      "source": "BHAGAVATA.md §5.1 (Book 10, ch. 1–4)",
+      "to": "bhagavata-purana"
+    },
+    {
+      "from": "kamsa",
+      "relation": "sought to kill",
+      "source": "BHAGAVATA.md §5.1 (Book 10, ch. 1–4)",
+      "to": "krishna"
+    },
+    {
+      "from": "kapila",
+      "relation": "appears in",
+      "source": "BHAGAVATA.md §4.1 (Book 3, ch. 25–33)",
+      "to": "bhagavata-purana"
+    },
+    {
+      "from": "kapila",
+      "relation": "is counted as an incarnation of",
+      "source": "BHAGAVATA.md §4.1 (Book 3, ch. 25–33)",
+      "to": "vishnu"
+    },
+    {
+      "from": "karna",
+      "relation": "appears in",
+      "source": "CHAPTER_01.md 1.8",
+      "to": "bhagavad-gita"
+    },
+    {
+      "from": "karna",
+      "relation": "appears in",
+      "source": "MAHABHARATA.md §1",
+      "to": "mahabharata"
+    },
+    {
+      "from": "ketu",
+      "relation": "was followed by in Siva's Vimshottari dasha",
+      "source": "SIVA_CHART.md §8.1 (Ketu 28 Mar 2017-27 Mar 2024, then Venus)",
+      "to": "shukra"
+    },
+    {
+      "from": "ketu",
+      "relation": "has as its dispositor",
+      "source": "SIVA_CHART.md §5 (Ketu in 11th, dispositor Sun)",
+      "to": "surya"
+    },
+    {
+      "from": "krishna",
+      "relation": "counts as his vibhuti among the Vasus",
+      "source": "CHAPTER_10.md 10.23",
+      "to": "agni"
+    },
+    {
+      "from": "krishna",
+      "relation": "counts as his vibhuti among the Pandavas",
+      "source": "CHAPTER_10.md 10.37",
+      "to": "arjuna"
+    },
+    {
+      "from": "krishna",
+      "relation": "drove the chariot for",
+      "source": "CHAPTER_01.md 1.24-1.25",
+      "to": "arjuna"
+    },
+    {
+      "from": "krishna",
+      "relation": "granted divine sight to",
+      "source": "CHAPTER_11.md 11.8",
+      "to": "arjuna"
+    },
+    {
+      "from": "krishna",
+      "relation": "taught the Gita to",
+      "source": "MAHABHARATA.md §3.5 (Bhishma Parva 6.25–42)",
+      "to": "arjuna"
+    },
+    {
+      "from": "krishna",
+      "relation": "appears in",
+      "source": "MAHABHARATA.md §3.5 (Bhishma Parva 6.25–42)",
+      "to": "bhagavad-gita"
+    },
+    {
+      "from": "krishna",
+      "relation": "teaches in",
+      "source": "CHAPTER_10.md 10.1-10.42",
+      "to": "bhagavad-gita"
+    },
+    {
+      "from": "krishna",
+      "relation": "appears in",
+      "source": "BHAGAVATA.md §5 (Book 10)",
+      "to": "bhagavata-purana"
+    },
+    {
+      "from": "krishna",
+      "relation": "counts as his vibhuti among the stars",
+      "source": "CHAPTER_10.md 10.21",
+      "to": "chandra"
+    },
+    {
+      "from": "krishna",
+      "relation": "counts as his vibhuti among birds",
+      "source": "CHAPTER_10.md 10.30",
+      "to": "garuda"
+    },
+    {
+      "from": "krishna",
+      "relation": "appears in",
+      "source": "GARUDA.md §2",
+      "to": "garuda-purana"
+    },
+    {
+      "from": "krishna",
+      "relation": "counts as his vibhuti among the gods",
+      "source": "CHAPTER_10.md 10.22",
+      "to": "indra"
+    },
+    {
+      "from": "krishna",
+      "relation": "killed",
+      "source": "BHAGAVATA.md §5.3 (Book 10, ch. 44)",
+      "to": "kamsa"
+    },
+    {
+      "from": "krishna",
+      "relation": "counts as his vibhuti among the perfected",
+      "source": "CHAPTER_10.md 10.26",
+      "to": "kapila"
+    },
+    {
+      "from": "krishna",
+      "relation": "appears in",
+      "source": "MAHABHARATA.md §3.5",
+      "to": "mahabharata"
+    },
+    {
+      "from": "krishna",
+      "relation": "counts as his vibhuti among divine sages",
+      "source": "CHAPTER_10.md 10.26",
+      "to": "narada"
+    },
+    {
+      "from": "krishna",
+      "relation": "counts as his vibhuti among daityas",
+      "source": "CHAPTER_10.md 10.30",
+      "to": "prahlada"
+    },
+    {
+      "from": "krishna",
+      "relation": "counts as his vibhuti among bearers of weapons",
+      "source": "CHAPTER_10.md 10.31",
+      "to": "rama"
+    },
+    {
+      "from": "krishna",
+      "relation": "named as his foremost form among wielders of weapons",
+      "source": "RAMAYANA.md §5 (Gita 10.31)",
+      "to": "rama"
+    },
+    {
+      "from": "krishna",
+      "relation": "counts as his vibhuti among the Vedas",
+      "source": "CHAPTER_10.md 10.22",
+      "to": "samaveda"
+    },
+    {
+      "from": "krishna",
+      "relation": "counts as his vibhuti among the Rudras",
+      "source": "CHAPTER_10.md 10.23",
+      "to": "shiva"
+    },
+    {
+      "from": "krishna",
+      "relation": "counts as his vibhuti among lights",
+      "source": "CHAPTER_10.md 10.21",
+      "to": "surya"
+    },
+    {
+      "from": "krishna",
+      "relation": "counts as his vibhuti among dwellers in water",
+      "source": "CHAPTER_10.md 10.29",
+      "to": "varuna"
+    },
+    {
+      "from": "krishna",
+      "relation": "counts as his vibhuti among purifiers",
+      "source": "CHAPTER_10.md 10.31",
+      "to": "vayu"
+    },
+    {
+      "from": "krishna",
+      "relation": "counts as his vibhuti among the Adityas",
+      "source": "CHAPTER_10.md 10.21",
+      "to": "vishnu"
+    },
+    {
+      "from": "krishna",
+      "relation": "is the Lord himself, the source of the descents",
+      "source": "DASHAVATARA.md §3 (Bhagavata 1.3.28) (verse to confirm)",
+      "to": "vishnu"
+    },
+    {
+      "from": "krishna",
+      "relation": "counts as his vibhuti among sages",
+      "source": "CHAPTER_10.md 10.37",
+      "to": "vyasa"
+    },
+    {
+      "from": "krishna",
+      "relation": "counts as his vibhuti among restrainers",
+      "source": "CHAPTER_10.md 10.29",
+      "to": "yama"
+    },
+    {
+      "from": "kurma",
+      "relation": "appears in",
+      "source": "DASHAVATARA.md §2 Stop 2 (Bhagavata 8.6–8) (verse to confirm)",
+      "to": "bhagavata-purana"
+    },
+    {
+      "from": "lakshmana",
+      "relation": "accompanied into exile",
+      "source": "RAMAYANA.md §3.2 (Ayodhya 2.1–2.119)",
+      "to": "rama"
+    },
+    {
+      "from": "lakshmana",
+      "relation": "appears in",
+      "source": "RAMAYANA.md §3.2",
+      "to": "ramayana"
+    },
+    {
+      "from": "mangala",
+      "relation": "aspects",
+      "source": "SIVA_CHART.md §6 (Mars in 12th aspects the 6th, where the Moon sits)",
+      "to": "chandra"
+    },
+    {
+      "from": "mangala",
+      "relation": "aspects",
+      "source": "SIVA_CHART.md §6 (Mars in 12th aspects the 3rd, where Saturn sits)",
+      "to": "shani"
+    },
+    {
+      "from": "matsya",
+      "relation": "appears in",
+      "source": "DASHAVATARA.md §2 Stop 1 (Bhagavata 8.24) (verse to confirm)",
+      "to": "bhagavata-purana"
+    },
+    {
+      "from": "nachiketa",
+      "relation": "questioned",
+      "source": "KATHA.md 1.1.20-1.1.29",
+      "to": "yama"
+    },
+    {
+      "from": "narada",
+      "relation": "appears in",
+      "source": "BHAGAVATA.md §2.1 (Book 1, ch. 1–2)",
+      "to": "bhagavata-purana"
+    },
+    {
+      "from": "narada",
+      "relation": "taught",
+      "source": "BHAGAVATA.md §4.2 (Book 4, ch. 8–12)",
+      "to": "dhruva"
+    },
+    {
+      "from": "narada",
+      "relation": "appears in",
+      "source": "RAMAYANA.md §3.1 (Bala 1.1.1–5)",
+      "to": "ramayana"
+    },
+    {
+      "from": "narada",
+      "relation": "advised",
+      "source": "BHAGAVATA.md §2.1 (Book 1, ch. 1–2)",
+      "to": "vyasa"
+    },
+    {
+      "from": "narasimha",
+      "relation": "appears in",
+      "source": "BHAGAVATA.md §4.3 (Book 7, ch. 8)",
+      "to": "bhagavata-purana"
+    },
+    {
+      "from": "narasimha",
+      "relation": "killed",
+      "source": "BHAGAVATA.md §4.3 (Book 7, ch. 8)",
+      "to": "hiranyakashipu"
+    },
+    {
+      "from": "narasimha",
+      "relation": "saved",
+      "source": "BHAGAVATA.md §4.3 (Book 7, ch. 8)",
+      "to": "prahlada"
+    },
+    {
+      "from": "parashurama",
+      "relation": "appears in",
+      "source": "DASHAVATARA.md §2 Stop 6 (Bhagavata 9.15–16) (verse to confirm)",
+      "to": "bhagavata-purana"
+    },
+    {
+      "from": "parashurama",
+      "relation": "taught",
+      "source": "DASHAVATARA.md §2 Stop 6",
+      "to": "bhishma"
+    },
+    {
+      "from": "parashurama",
+      "relation": "taught",
+      "source": "DASHAVATARA.md §2 Stop 6",
+      "to": "drona"
+    },
+    {
+      "from": "parashurama",
+      "relation": "taught",
+      "source": "DASHAVATARA.md §2 Stop 6",
+      "to": "karna"
+    },
+    {
+      "from": "parashurama",
+      "relation": "appears in",
+      "source": "DASHAVATARA.md §2 Stop 6",
+      "to": "mahabharata"
+    },
+    {
+      "from": "prahlada",
+      "relation": "appears in",
+      "source": "BHAGAVATA.md §4.3 (Book 7)",
+      "to": "bhagavata-purana"
+    },
+    {
+      "from": "prahlada",
+      "relation": "soothed",
+      "source": "BHAGAVATA.md §4.3 (Book 7, ch. 8)",
+      "to": "narasimha"
+    },
+    {
+      "from": "prahlada",
+      "relation": "is a devotee of",
+      "source": "BHAGAVATA.md §4.3 (Book 7)",
+      "to": "vishnu"
+    },
+    {
+      "from": "rahu",
+      "relation": "is paired with as the opposite lunar node",
+      "source": "FOUNDATIONS.md §6 (Rahu and Ketu are the two lunar nodes, always exactly 180 degrees apart)",
+      "to": "ketu"
+    },
+    {
+      "from": "rahu",
+      "relation": "has as its dispositor",
+      "source": "SIVA_CHART.md §5 (Rahu in 5th, dispositor Saturn)",
+      "to": "shani"
+    },
+    {
+      "from": "rahu",
+      "relation": "was beheaded by",
+      "source": "FOUNDATIONS.md §6 (myth: Rahu's head cut off by Vishnu after drinking the nectar)",
+      "to": "vishnu"
+    },
+    {
+      "from": "rama",
+      "relation": "is the brother of",
+      "source": "RAMAYANA.md §3.1 (Bala 1.18)",
+      "to": "lakshmana"
+    },
+    {
+      "from": "rama",
+      "relation": "appears in",
+      "source": "MAHABHARATA.md §3.3 (Vana Parva 3.258–275, Ramopakhyana)",
+      "to": "mahabharata"
+    },
+    {
+      "from": "rama",
+      "relation": "appears in",
+      "source": "RAMAYANA.md §1",
+      "to": "ramayana"
+    },
+    {
+      "from": "rama",
+      "relation": "killed",
+      "source": "RAMAYANA.md §3.6 (Yuddha 6.108)",
+      "to": "ravana"
+    },
+    {
+      "from": "rama",
+      "relation": "broke the bow of",
+      "source": "RAMAYANA.md §3.1 (Bala 1.66–67)",
+      "to": "shiva"
+    },
+    {
+      "from": "rama",
+      "relation": "married",
+      "source": "RAMAYANA.md §3.1 (Bala 1.73)",
+      "to": "sita"
+    },
+    {
+      "from": "ravana",
+      "relation": "appears in",
+      "source": "RAMAYANA.md §3.3",
+      "to": "ramayana"
+    },
+    {
+      "from": "ravana",
+      "relation": "is a devotee of",
+      "source": "RAMAYANA.md §7",
+      "to": "shiva"
+    },
+    {
+      "from": "ravana",
+      "relation": "abducted",
+      "source": "RAMAYANA.md §3.3 (Aranya 3.42–44)",
+      "to": "sita"
+    },
+    {
+      "from": "rigveda",
+      "relation": "was arranged into the four Vedas by",
+      "source": "RIG_VEDA.md §4.2 (traditional picture)",
+      "to": "vyasa"
+    },
+    {
+      "from": "samaveda",
+      "relation": "draws almost all its verses from",
+      "source": "SAMA_VEDA.md §1 Overview and §2.1 (roughly 95% Rigvedic material)",
+      "to": "rigveda"
+    },
+    {
+      "from": "samaveda",
+      "relation": "was arranged into the four Vedas by",
+      "source": "SAMA_VEDA.md §1 Overview (Vyasa said to have arranged the Vedic hymns into the four collections)",
+      "to": "vyasa"
+    },
+    {
+      "from": "sanjaya",
+      "relation": "appears in",
+      "source": "CHAPTER_01.md 1.1",
+      "to": "bhagavad-gita"
+    },
+    {
+      "from": "sanjaya",
+      "relation": "narrated the battle to",
+      "source": "CHAPTER_01.md 1.1",
+      "to": "dhritarashtra"
+    },
+    {
+      "from": "shani",
+      "relation": "aspects",
+      "source": "SIVA_CHART.md §6 (Saturn in 3rd aspects the 12th, where Mars and Mercury sit)",
+      "to": "budha"
+    },
+    {
+      "from": "shani",
+      "relation": "was followed by in Siva's Vimshottari dasha",
+      "source": "SIVA_CHART.md §8.1 (Saturn to 28 Mar 2000, then Mercury)",
+      "to": "budha"
+    },
+    {
+      "from": "shani",
+      "relation": "transits over the natal Moon of in Sade Sati",
+      "source": "SIVA_CHART.md §9.2 (Saturn in sidereal Pisces 29 Mar 2025-3 Jun 2027, over Siva's natal Moon)",
+      "to": "chandra"
+    },
+    {
+      "from": "shani",
+      "relation": "aspects",
+      "source": "SIVA_CHART.md §6 (Saturn in 3rd aspects the 9th, where Jupiter sits)",
+      "to": "guru"
+    },
+    {
+      "from": "shani",
+      "relation": "aspects",
+      "source": "SIVA_CHART.md §6 (Saturn in 3rd aspects the 12th, where Mars and Mercury sit)",
+      "to": "mangala"
+    },
+    {
+      "from": "shani",
+      "relation": "aspects",
+      "source": "SIVA_CHART.md §6 (Saturn in 3rd aspects the 5th, where Rahu sits)",
+      "to": "rahu"
+    },
+    {
+      "from": "shiva",
+      "relation": "appears in",
+      "source": "GARUDA.md §2",
+      "to": "garuda-purana"
+    },
+    {
+      "from": "sita",
+      "relation": "gave her hair-jewel to",
+      "source": "RAMAYANA.md §3.5 (Sundara 5.36)",
+      "to": "hanuman"
+    },
+    {
+      "from": "sita",
+      "relation": "appears in",
+      "source": "RAMAYANA.md §3.1",
+      "to": "ramayana"
+    },
+    {
+      "from": "soma",
+      "relation": "is a principal deity of",
+      "source": "RIG_VEDA.md §2.2 (Mandala 9 entirely devoted to Soma Pavamana)",
+      "to": "rigveda"
+    },
+    {
+      "from": "soma",
+      "relation": "is a principal deity of",
+      "source": "SAMA_VEDA.md §1 Overview and §2.1 (Pavamana Kanda, SV 467-585)",
+      "to": "samaveda"
+    },
+    {
+      "from": "surya",
+      "relation": "aspects",
+      "source": "SIVA_CHART.md §6 (Sun in 11th aspects the 5th, where Rahu sits)",
+      "to": "rahu"
+    },
+    {
+      "from": "surya",
+      "relation": "is praised in hymns of",
+      "source": "RIG_VEDA.md §5.4 (about 35 hymns to Surya)",
+      "to": "rigveda"
+    },
+    {
+      "from": "surya",
+      "relation": "revealed the White Yajur Veda to Yajnavalkya",
+      "source": "YAJUR_VEDA.md §2 (traditional story of the split)",
+      "to": "yajurveda"
+    },
+    {
+      "from": "uddalaka",
+      "relation": "was father of",
+      "source": "KATHA.md 1.1.1-1.1.6",
+      "to": "nachiketa"
+    },
+    {
+      "from": "uddalaka",
+      "relation": "taught his son",
+      "source": "CHANDOGYA.md 6.1-6.16",
+      "to": "shvetaketu"
+    },
+    {
+      "from": "vamana",
+      "relation": "appears in",
+      "source": "DASHAVATARA.md §2 Stop 5 (Bhagavata 8.18–22) (verse to confirm)",
+      "to": "bhagavata-purana"
+    },
+    {
+      "from": "varaha",
+      "relation": "appears in",
+      "source": "DASHAVATARA.md §2 Stop 3 (Bhagavata 3.13, 3.18–19) (verse to confirm)",
+      "to": "bhagavata-purana"
+    },
+    {
+      "from": "varuna",
+      "relation": "has a hymn addressed to him in",
+      "source": "ATHARVA_VEDA.md §5.3 and §6.3 (hymn 4.16, Varuna's spies)",
+      "to": "atharvaveda"
+    },
+    {
+      "from": "varuna",
+      "relation": "is a principal deity of",
+      "source": "RIG_VEDA.md §5.3 (about 25 hymns; Mandala 7 confession hymns 7.86-7.89)",
+      "to": "rigveda"
+    },
+    {
+      "from": "vayu",
+      "relation": "is the father of",
+      "source": "MAHABHARATA.md §3.3 (Vana Parva 146–150)",
+      "to": "bhima"
+    },
+    {
+      "from": "vayu",
+      "relation": "is the father of",
+      "source": "MAHABHARATA.md §3.3 (Vana Parva 146–150)",
+      "to": "hanuman"
+    },
+    {
+      "from": "vinata",
+      "relation": "is the mother of",
+      "source": "MAHABHARATA.md §3.1 (Astika Parva; Adi Parva 30 / Ganguli Section XXXIV)",
+      "to": "garuda"
+    },
+    {
+      "from": "vinata",
+      "relation": "appears in",
+      "source": "MAHABHARATA.md §3.1 (Astika Parva)",
+      "to": "mahabharata"
+    },
+    {
+      "from": "vishnu",
+      "relation": "descended as",
+      "source": "DASHAVATARA.md §3 (Bhagavata 1.3 list; Jayadeva Gita Govinda ninth) (verse to confirm)",
+      "to": "balarama"
+    },
+    {
+      "from": "vishnu",
+      "relation": "appears in",
+      "source": "BHAGAVATA.md §1",
+      "to": "bhagavata-purana"
+    },
+    {
+      "from": "vishnu",
+      "relation": "descended as",
+      "source": "DASHAVATARA.md §2 Stop 9 (Bhagavata 1.3.24) (verse to confirm)",
+      "to": "buddha"
+    },
+    {
+      "from": "vishnu",
+      "relation": "made into the Pole Star",
+      "source": "BHAGAVATA.md §4.2 (Book 4, ch. 8–12)",
+      "to": "dhruva"
+    },
+    {
+      "from": "vishnu",
+      "relation": "offered a boon to",
+      "source": "MAHABHARATA.md §3.1 (Astika Parva; Adi Parva 30 / Ganguli Section XXXIV)",
+      "to": "garuda"
+    },
+    {
+      "from": "vishnu",
+      "relation": "taught",
+      "source": "GARUDA.md §2–§3.1 (Preta Kalpa)",
+      "to": "garuda"
+    },
+    {
+      "from": "vishnu",
+      "relation": "appears in",
+      "source": "GARUDA.md §1",
+      "to": "garuda-purana"
+    },
+    {
+      "from": "vishnu",
+      "relation": "descended as",
+      "source": "DASHAVATARA.md §2 Stop 10 (Bhagavata 12.2; 1.3.25) (verse to confirm)",
+      "to": "kalki"
+    },
+    {
+      "from": "vishnu",
+      "relation": "descended as",
+      "source": "DASHAVATARA.md §2 Stop 8 (Bhagavata 1.3.28 variant recorded in §3) (verse to confirm)",
+      "to": "krishna"
+    },
+    {
+      "from": "vishnu",
+      "relation": "descended as",
+      "source": "DASHAVATARA.md §2 Stop 2 (Bhagavata 8.6–8) (verse to confirm)",
+      "to": "kurma"
+    },
+    {
+      "from": "vishnu",
+      "relation": "appears in",
+      "source": "MAHABHARATA.md §3.1 (Astika Parva); §3.8 (Vishnu Sahasranama)",
+      "to": "mahabharata"
+    },
+    {
+      "from": "vishnu",
+      "relation": "descended as",
+      "source": "DASHAVATARA.md §2 Stop 1 (Bhagavata 8.24) (verse to confirm)",
+      "to": "matsya"
+    },
+    {
+      "from": "vishnu",
+      "relation": "descended as",
+      "source": "DASHAVATARA.md §3 (named among the twenty-two descents, Bhagavata 1.3) (verse to confirm)",
+      "to": "narada"
+    },
+    {
+      "from": "vishnu",
+      "relation": "descended as",
+      "source": "DASHAVATARA.md §2 Stop 4 (Bhagavata 7.8) (verse to confirm)",
+      "to": "narasimha"
+    },
+    {
+      "from": "vishnu",
+      "relation": "descended as",
+      "source": "DASHAVATARA.md §2 Stop 6 (Bhagavata 9.15–16) (verse to confirm)",
+      "to": "parashurama"
+    },
+    {
+      "from": "vishnu",
+      "relation": "descended as",
+      "source": "DASHAVATARA.md §2 Stop 7; RAMAYANA.md §1 (seventh avatara)",
+      "to": "rama"
+    },
+    {
+      "from": "vishnu",
+      "relation": "explained death to",
+      "source": "GARUDA.md §2 (one strand of the tradition)",
+      "to": "shiva"
+    },
+    {
+      "from": "vishnu",
+      "relation": "descended as",
+      "source": "DASHAVATARA.md §2 Stop 5 (Bhagavata 8.18–22) (verse to confirm)",
+      "to": "vamana"
+    },
+    {
+      "from": "vishnu",
+      "relation": "descended as",
+      "source": "DASHAVATARA.md §2 Stop 3 (Bhagavata 3.13, 3.18–19) (verse to confirm)",
+      "to": "varaha"
+    },
+    {
+      "from": "vishnu",
+      "relation": "descended as",
+      "source": "DASHAVATARA.md §3 (named among the twenty-two descents, Bhagavata 1.3) (verse to confirm)",
+      "to": "vyasa"
+    },
+    {
+      "from": "vishvamitra",
+      "relation": "trained",
+      "source": "RAMAYANA.md §3.1 (Bala 1.18)",
+      "to": "rama"
+    },
+    {
+      "from": "vishvamitra",
+      "relation": "appears in",
+      "source": "RAMAYANA.md §3.1",
+      "to": "ramayana"
+    },
+    {
+      "from": "vyasa",
+      "relation": "appears in",
+      "source": "BHAGAVATA.md §2.1 (Book 1, ch. 1–2)",
+      "to": "bhagavata-purana"
+    },
+    {
+      "from": "vyasa",
+      "relation": "is the grandfather of",
+      "source": "MAHABHARATA.md §1",
+      "to": "dhritarashtra"
+    },
+    {
+      "from": "vyasa",
+      "relation": "appears in",
+      "source": "MAHABHARATA.md §1",
+      "to": "mahabharata"
+    },
+    {
+      "from": "vyasa",
+      "relation": "composed",
+      "source": "CHAPTER_10.md Glossary (10.37)",
+      "to": "mahabharata"
+    },
+    {
+      "from": "vyasa",
+      "relation": "granted divine sight to",
+      "source": "CHAPTER_01.md The frame",
+      "to": "sanjaya"
+    },
+    {
+      "from": "yajnavalkya",
+      "relation": "taught",
+      "source": "BRIHADARANYAKA.md 4.1-4.2",
+      "to": "janaka"
+    },
+    {
+      "from": "yajnavalkya",
+      "relation": "prayed to",
+      "source": "YAJUR_VEDA.md §2 (traditional story of the split)",
+      "to": "surya"
+    },
+    {
+      "from": "yajnavalkya",
+      "relation": "received the revealed Shukla Yajur Veda",
+      "source": "YAJUR_VEDA.md §7.1 (Brihadaranyaka; sage to whom the Shukla Yajur Veda was revealed)",
+      "to": "yajurveda"
+    },
+    {
+      "from": "yajurveda",
+      "relation": "reuses mantras from, including the Purusha Sukta",
+      "source": "YAJUR_VEDA.md §5.2 (Purusha Sukta as Vajasaneyi Samhita 31) and RIG_VEDA.md §1 Overview",
+      "to": "rigveda"
+    },
+    {
+      "from": "yama",
+      "relation": "taught",
+      "source": "KATHA.md 1.1.20-2.3.18",
+      "to": "nachiketa"
+    },
+    {
+      "from": "yudhishthira",
+      "relation": "appears in",
+      "source": "CHAPTER_01.md 1.16",
+      "to": "bhagavad-gita"
+    },
+    {
+      "from": "yudhishthira",
+      "relation": "staked in the dice game",
+      "source": "MAHABHARATA.md §3.2 (Sabha 2.58–68)",
+      "to": "draupadi"
+    },
+    {
+      "from": "yudhishthira",
+      "relation": "deceived with a half-truth",
+      "source": "MAHABHARATA.md §3.6 (Drona Parva 7)",
+      "to": "drona"
+    },
+    {
+      "from": "yudhishthira",
+      "relation": "appears in",
+      "source": "MAHABHARATA.md §1",
+      "to": "mahabharata"
+    }
+  ]
+}
