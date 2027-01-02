@@ -5,20 +5,21 @@
 #app{position:fixed;inset:0}canvas{display:block}
 .hud{position:fixed;z-index:5;left:18px;top:16px;max-width:min(430px,calc(100vw - 36px));pointer-events:none}
 h1{margin:0;font-size:clamp(24px,4vw,44px);line-height:1.02;text-shadow:0 4px 30px #000}.sub{color:#d8ccff;margin-top:8px;line-height:1.45;text-shadow:0 2px 12px #000}
-.controls{position:fixed;z-index:6;left:18px;bottom:18px;display:flex;gap:8px;flex-wrap:wrap;max-width:calc(100vw - 36px)}
+.controls{position:fixed;z-index:10;left:18px;bottom:18px;display:flex;gap:8px;flex-wrap:wrap;max-width:min(760px,calc(100vw - 440px))}
 button,input{border:1px solid #ffffff33;background:#140d2acc;color:#fff;border-radius:999px;padding:10px 14px;backdrop-filter:blur(10px);font:inherit}
 button{cursor:pointer}button.active{background:#f5b942;color:#201203;border-color:#f5b942}input{width:210px;outline:none}
-#panel{position:fixed;z-index:7;right:18px;top:18px;width:min(380px,calc(100vw - 36px));max-height:calc(100vh - 36px);overflow:auto;background:#100a24e8;border:1px solid #ffffff2b;border-radius:22px;padding:20px;backdrop-filter:blur(16px);box-shadow:0 24px 80px #0009}
+#panel{display:none;position:fixed;z-index:7;right:18px;top:18px;width:min(380px,calc(100vw - 36px));max-height:calc(100vh - 36px);overflow:auto;background:#100a24e8;border:1px solid #ffffff2b;border-radius:22px;padding:20px;backdrop-filter:blur(16px);box-shadow:0 24px 80px #0009}
 #panel h2{margin:0 34px 4px 0;font-size:30px}.sanskrit{color:#f5b942;font-size:20px}.meta{color:#bfb3e6;text-transform:uppercase;letter-spacing:.12em;font-size:11px;margin:12px 0}
-#panel p{line-height:1.55;color:#f2edff}.sources{color:#bfb3e6;font-size:13px;line-height:1.5}.close{position:absolute;right:12px;top:12px;padding:6px 10px}
+#panel p{line-height:1.55;color:#f2edff}.sources{color:#bfb3e6;font-size:13px;line-height:1.5}.close{position:sticky;float:right;top:0;z-index:2;padding:6px 10px}
 .conn{display:block;width:100%;text-align:left;margin:7px 0;border-radius:14px}.conn small{color:#cbbfff}
 #hint{position:fixed;right:18px;bottom:18px;z-index:5;color:#d8ccff;background:#0007;padding:8px 12px;border-radius:999px}
-@media(max-width:760px){#panel{top:auto;bottom:76px;right:12px;left:12px;width:auto;max-height:46vh}.hud{left:12px;top:12px}.sub{display:none}.controls{left:12px;bottom:12px}#hint{display:none}input{width:150px}}
+@media(max-width:1100px){#hint{display:none}.controls{max-width:calc(100vw - 36px)}}
+@media(max-width:760px){#panel{top:auto;bottom:92px;right:12px;left:12px;width:auto;max-height:40vh}.hud{left:12px;top:12px}.sub{display:none}.controls{left:12px;bottom:12px}#hint{display:none}input{width:150px}}
 </style>
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
 </head><body><div id="app"></div>
 <div class="hud"><h1>Vedic Knowledge Universe</h1><div class="sub"><span id="counts">Sourced nodes and public connections.</span> Drag to orbit, scroll to zoom, tap a glowing node to travel through its relationships.</div></div>
-<div class="controls"><input id="search" placeholder="Search Krishna, Gita…"><button data-deck="All" class="active">All</button></div>
+<div class="controls"><input id="search" list="nodeNames" placeholder="Search Krishna, Gita…"><datalist id="nodeNames"></datalist><button data-deck="All" class="active">All</button></div>
 <aside id="panel"><button class="close" id="close">×</button><div id="panelBody"><h2>Begin anywhere</h2><p>Choose a node. Its summary, sources and labelled connections will appear here.</p></div></aside>
 <div id="hint">3D · PBR · instancing · particles · volumetric light</div>
 <script type="module">
@@ -26,7 +27,7 @@ import * as THREE from 'three';
 import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
 const app=document.querySelector('#app');
 const scene=new THREE.Scene(); scene.fog=new THREE.FogExp2(0x05030d,.012);
-const camera=new THREE.PerspectiveCamera(55,innerWidth/innerHeight,.1,500); camera.position.set(0,18,58);
+const camera=new THREE.PerspectiveCamera(55,innerWidth/innerHeight,.1,500); camera.position.set(0,18,innerWidth<760?82:62);
 const renderer=new THREE.WebGLRenderer({antialias:true}); renderer.setSize(innerWidth,innerHeight); renderer.setPixelRatio(Math.min(devicePixelRatio,2)); renderer.shadowMap.enabled=true; renderer.toneMapping=THREE.ACESFilmicToneMapping; app.append(renderer.domElement);
 const controls=new OrbitControls(camera,renderer.domElement); controls.enableDamping=true; controls.minDistance=12; controls.maxDistance=110;
 scene.add(new THREE.AmbientLight(0x8877ff,.75));
@@ -40,13 +41,13 @@ const starGeo=new THREE.SphereGeometry(.055,6,6), starMat=new THREE.MeshBasicMat
 const stars=new THREE.InstancedMesh(starGeo,starMat,1800), dummy=new THREE.Object3D();
 for(let i=0;i<1800;i++){const r=55+Math.random()*90,th=Math.random()*Math.PI*2,ph=Math.acos(2*Math.random()-1);dummy.position.set(r*Math.sin(ph)*Math.cos(th),r*Math.cos(ph)*.65,r*Math.sin(ph)*Math.sin(th));const s=.5+Math.random()*1.8;dummy.scale.setScalar(s);dummy.updateMatrix();stars.setMatrixAt(i,dummy.matrix)}scene.add(stars);
 const graph=await fetch('universe/graph.json').then(r=>r.json()); document.querySelector('#counts').textContent=`${graph.nodes.length} sourced nodes · ${graph.edges.length} public connections.`;
-const decks=[...new Set(graph.nodes.map(n=>n.deck))];
+const decks=[...new Set(graph.nodes.map(n=>n.deck))]; document.querySelector('#nodeNames').innerHTML=graph.nodes.map(n=>`<option value="${n.name}">`).join('');
 const palette=[0xffb84d,0x7c4dff,0x00c2ff,0xff4d8d,0x35e0a1,0xffe066,0xb388ff,0xff7043];
 const deckColor=Object.fromEntries(decks.map((d,i)=>[d,palette[i%palette.length]]));
 const deckCenter={}; decks.forEach((d,i)=>{const a=i/decks.length*Math.PI*2;deckCenter[d]=new THREE.Vector3(Math.cos(a)*24,Math.sin(i*2.1)*7,Math.sin(a)*24)});
 const byId=new Map(graph.nodes.map(n=>[n.id,n])); const degree={}; graph.edges.forEach(e=>{degree[e.from]=(degree[e.from]||0)+1;degree[e.to]=(degree[e.to]||0)+1});
 const counters={}; graph.nodes.forEach(n=>{const i=counters[n.deck]=(counters[n.deck]||0)+1;const a=i*2.39996,r=3.2+Math.sqrt(i)*1.55;n.pos=deckCenter[n.deck].clone().add(new THREE.Vector3(Math.cos(a)*r,Math.sin(i*1.7)*3.2,Math.sin(a)*r*.72))});
-function label(text,color){const c=document.createElement('canvas');c.width=512;c.height=112;const x=c.getContext('2d');x.font='600 42px Inter,system-ui';x.textAlign='center';x.shadowColor='#000';x.shadowBlur=12;x.fillStyle='#fff';x.fillText(text,256,58);const sp=new THREE.Sprite(new THREE.SpriteMaterial({map:new THREE.CanvasTexture(c),transparent:true,depthWrite:false}));sp.scale.set(7.2,1.58,1);return sp}
+function label(text,color){const c=document.createElement('canvas');c.width=512;c.height=112;const x=c.getContext('2d');x.font='600 42px Inter,system-ui';x.textAlign='center';x.shadowColor='#000';x.shadowBlur=12;x.fillStyle='#fff';x.fillText(text,256,58);const sp=new THREE.Sprite(new THREE.SpriteMaterial({map:new THREE.CanvasTexture(c),transparent:true,depthWrite:false}));sp.scale.set(innerWidth<760?4.1:5.4,innerWidth<760?.9:1.18,1);return sp}
 const nodeGroup=new THREE.Group(), meshes=[]; scene.add(nodeGroup);
 for(const n of graph.nodes){const size=.55+Math.min(1.15,(degree[n.id]||0)*.09);const m=new THREE.Mesh(new THREE.SphereGeometry(size,28,20),new THREE.MeshStandardMaterial({color:deckColor[n.deck],emissive:deckColor[n.deck],emissiveIntensity:.32,roughness:.28,metalness:.45}));m.position.copy(n.pos);m.castShadow=true;m.userData.node=n;nodeGroup.add(m);meshes.push(m);const l=label(n.name);l.position.copy(n.pos).add(new THREE.Vector3(0,size+1.05,0));l.userData.node=n;nodeGroup.add(l);n.mesh=m;n.label=l}
 const edgeGroup=new THREE.Group();scene.add(edgeGroup);
@@ -55,19 +56,19 @@ for(const e of graph.edges){const a=byId.get(e.from),b=byId.get(e.to);if(!a||!b)
 const pGeo=new THREE.BufferGeometry(),pCount=900,pPos=new Float32Array(pCount*3);for(let i=0;i<pCount;i++){pPos.set([(Math.random()-.5)*85,(Math.random()-.5)*42,(Math.random()-.5)*85],i*3)}pGeo.setAttribute('position',new THREE.BufferAttribute(pPos,3));const dust=new THREE.Points(pGeo,new THREE.PointsMaterial({color:0xffd28a,size:.09,transparent:true,opacity:.55}));scene.add(dust);
 let selected=null,targetPos=null;
 function neighbours(id){return graph.edges.filter(e=>e.from===id||e.to===id).map(e=>({edge:e,node:byId.get(e.from===id?e.to:e.from),dir:e.from===id?'→':'←'}))}
-function select(n,fly=true){selected=n;meshes.forEach(m=>{m.material.emissiveIntensity=m.userData.node===n?1.25:.28;m.scale.setScalar(m.userData.node===n?1.35:1)});graph.edges.forEach(e=>{const on=e.from===n.id||e.to===n.id;e.line.material.opacity=on?.95:.05;e.line.material.color.set(on?0xffc45e:0x9d8cff)});
+function select(n,fly=true){selected=n;document.querySelector('#panel').style.display='block';meshes.forEach(m=>{const on=m.userData.node===n;m.material.emissiveIntensity=on?1.25:.28;m.scale.setScalar(on?1.35:1);m.userData.node.label.material.opacity=on?1:.72;m.userData.node.label.scale.set(on?6.4:(innerWidth<760?4.1:5.4),on?1.4:(innerWidth<760?.9:1.18),1)});graph.edges.forEach(e=>{const on=e.from===n.id||e.to===n.id;e.line.material.opacity=on?.95:.05;e.line.material.color.set(on?0xffc45e:0x9d8cff)});
  const conns=neighbours(n.id);document.querySelector('#panelBody').innerHTML=`<h2>${n.name}</h2><div class="sanskrit">${n.sanskrit||''}</div><div class="meta">${n.deck} · ${n.kind} · ${conns.length} connections</div><p>${n.summary}</p><div class="sources"><b>Sources</b><br>${(n.sources||[]).join('<br>')}</div><div class="meta">Travel</div>${conns.map(({edge,node,dir})=>`<button class="conn" data-id="${node.id}"><b>${dir} ${node.name}</b><br><small>${edge.label||edge.relation||edge.type||'connected'}</small></button>`).join('')}`;
- document.querySelectorAll('.conn').forEach(b=>b.onclick=()=>select(byId.get(b.dataset.id))); if(fly)targetPos=n.pos.clone().add(new THREE.Vector3(0,4,17));}
+ document.querySelectorAll('.conn').forEach(b=>b.onclick=()=>select(byId.get(b.dataset.id))); if(fly){targetPos=n.pos.clone().add(new THREE.Vector3(0,innerWidth<760?7:4,innerWidth<760?25:18));controls.target.copy(n.pos).add(new THREE.Vector3(0,innerWidth<760?-3:0,0))}}
 const ray=new THREE.Raycaster(),mouse=new THREE.Vector2();let down=0;
 renderer.domElement.addEventListener('pointerdown',()=>down=Date.now());
 renderer.domElement.addEventListener('pointerup',ev=>{if(Date.now()-down>220)return;mouse.set(ev.clientX/innerWidth*2-1,-(ev.clientY/innerHeight)*2+1);ray.setFromCamera(mouse,camera);const hit=ray.intersectObjects(meshes.filter(m=>m.visible))[0];if(hit)select(hit.object.userData.node)});
 const controlsBar=document.querySelector('.controls');
 decks.forEach(d=>{const b=document.createElement('button');b.textContent=d;b.dataset.deck=d;controlsBar.append(b)});
-controlsBar.addEventListener('click',e=>{if(e.target.tagName!=='BUTTON')return;document.querySelectorAll('.controls button').forEach(b=>b.classList.toggle('active',b===e.target));const d=e.target.dataset.deck;graph.nodes.forEach(n=>{const on=d==='All'||n.deck===d;n.mesh.visible=on;n.label.visible=on});graph.edges.forEach(ed=>ed.line.visible=d==='All'||byId.get(ed.from).deck===d||byId.get(ed.to).deck===d)});
+controlsBar.addEventListener('click',e=>{if(e.target.tagName!=='BUTTON')return;document.querySelectorAll('.controls button').forEach(b=>b.classList.toggle('active',b===e.target));const d=e.target.dataset.deck;graph.nodes.forEach(n=>{const on=d==='All'||n.deck===d;n.mesh.visible=on;n.label.visible=on});graph.edges.forEach(ed=>ed.line.visible=d==='All'||byId.get(ed.from).deck===d||byId.get(ed.to).deck===d);const c=d==='All'?new THREE.Vector3():deckCenter[d];controls.target.copy(c);targetPos=c.clone().add(new THREE.Vector3(0,8,innerWidth<760?48:42))});
 document.querySelector('#search').addEventListener('keydown',e=>{if(e.key!=='Enter')return;const q=e.target.value.toLowerCase();const n=graph.nodes.find(n=>n.name.toLowerCase().includes(q)||n.id.includes(q));if(n)select(n)});
-document.querySelector('#close').onclick=()=>{selected=null;graph.edges.forEach(e=>{e.line.material.opacity=.18;e.line.material.color.set(0x9d8cff)});meshes.forEach(m=>{m.material.emissiveIntensity=.32;m.scale.setScalar(1)});document.querySelector('#panelBody').innerHTML='<h2>Begin anywhere</h2><p>Choose a node. Its summary, sources and labelled connections will appear here.</p>'};
-select(byId.get('krishna')||graph.nodes[0],false);
+document.querySelector('#close').onclick=()=>{document.querySelector('#panel').style.display='none';selected=null;graph.edges.forEach(e=>{e.line.material.opacity=.18;e.line.material.color.set(0x9d8cff)});meshes.forEach(m=>{m.material.emissiveIntensity=.32;m.scale.setScalar(1)});document.querySelector('#panelBody').innerHTML='<h2>Begin anywhere</h2><p>Choose a node. Its summary, sources and labelled connections will appear here.</p>'};
+
 const clock=new THREE.Clock();
-function animate(){requestAnimationFrame(animate);const t=clock.getElapsedTime();nodeGroup.rotation.y=t*.018;edgeGroup.rotation.y=t*.018;dust.rotation.y=t*.01;stars.rotation.y=t*.004;if(selected)selected.mesh.scale.setScalar(1.28+Math.sin(t*4)*.08);if(targetPos){camera.position.lerp(targetPos,.045);controls.target.lerp(selected.pos,.06);if(camera.position.distanceTo(targetPos)<.25)targetPos=null}controls.update();renderer.render(scene,camera)}animate();
+function animate(){requestAnimationFrame(animate);const t=clock.getElapsedTime();dust.rotation.y=t*.01;stars.rotation.y=t*.004;if(selected)selected.mesh.scale.setScalar(1.28+Math.sin(t*4)*.08);if(targetPos){camera.position.lerp(targetPos,.045);if(selected)controls.target.lerp(selected.pos.clone().add(new THREE.Vector3(0,innerWidth<760?-3:0,0)),.06);if(camera.position.distanceTo(targetPos)<.25)targetPos=null}controls.update();renderer.render(scene,camera)}animate();
 addEventListener('resize',()=>{camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();renderer.setSize(innerWidth,innerHeight)});
 </script></body></html>
