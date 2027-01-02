@@ -23,7 +23,7 @@ Method: three parallel extractors read the files below, each writing a JSON frag
 - Gita: `gita/CHAPTER_01.md`, `gita/CHAPTER_10.md`, `gita/CHAPTER_11.md`
 - Upanishads: `upanishads/BRIHADARANYAKA.md`, `CHANDOGYA.md`, `KATHA.md`, `ISHA.md`, `KENA.md`, `MUNDAKA.md`, `MANDUKYA.md`, `TAITTIRIYA.md`, `AITAREYA.md`, `PRASHNA.md`, `SHVETASHVATARA.md`, `KAUSHITAKI.md`, `MAITRI.md`
 - Vedas: `vedas/RIG_VEDA.md`, `SAMA_VEDA.md`, `YAJUR_VEDA.md`, `ATHARVA_VEDA.md`
-- Jyotisha: `jyotisha/FOUNDATIONS.md`, `jyotisha/SIVA_CHART.md`
+- Jyotisha: `jyotisha/FOUNDATIONS.md`
 
 ## Duplicates dropped at merge (3)
 
@@ -42,7 +42,7 @@ Kept to the 70-node v1 target; the following named figures from the read files a
 - Puranas/Itihasas: Devahuti (Kapila's mother), Hiranyaksha (Varaha's foe), Manu/Satyavrata, Hayagriva, Bali, Aruna (Garuda's brother), Kaushalya, Bharata, Uddhava, Parikshit.
 - Upanishads: Satyakama, Gargi, Maitreyi, Ajatashatru, Balaki, Jabala, Raikva, Sanatkumara. (Narada is in, as a Puranas sage; his Chandogya teacher Sanatkumara is not, so that link is absent.)
 - Vedas: Mitra, Savitri, Ushas, Rudra, Brihaspati.
-- No rashi or nakshatra nodes in v1, so no graha→rashi or graha→nakshatra edges, even though the Jyotisha files state placements. The grahas connect instead through the Vimshottari dasha chain, the Rahu–Ketu axis, Sade Sati (Shani→Chandra), dispositors, and the 13 traditional-aspect (drishti) edges from SIVA_CHART.md §6 — all specific to Siva's chart, as their sources say.
+- No rashi or nakshatra nodes in v1. Public graha connections are limited to general textual relationships; personal-chart placements, aspects, dispositors and dasha dates are excluded.
 
 ## Deliberate omissions (strict-rule calls)
 
@@ -53,6 +53,6 @@ Kept to the 70-node v1 target; the following named figures from the read files a
 ## Notes for v2
 
 - The `vishnu → narada` and `vishnu → vyasa` "descended as" edges come from the Bhagavata 1.3 twenty-two list, not the ten — the file states both are named among the twenty-two descents.
-- The dasha chain includes `ketu → shukra` (Venus): Shukra is Venus and is in the node list, so the chain Saturn → Mercury → Ketu → Venus is complete as SIVA_CHART.md §8.1 states it.
+- Personal dasha chains and dates are excluded from the public graph.
 - Kind is a coarse bucket in v1: epic antagonists (Ravana, Kamsa, Duryodhana, Hiranyakashipu) are filed as `hero` alongside protagonists, since the schema has no antagonist kind.
 - Lenses are tagged only where the files support them: Vaishnava for Vishnu, Krishna, Rama, Sita, Lakshmana, Hanuman, Balarama, Dhruva, Prahlada, Garuda, the avataras, Parashurama, Kalki, Bhagavata Purana and Garuda Purana; Shaiva for Shiva; nothing else tagged.

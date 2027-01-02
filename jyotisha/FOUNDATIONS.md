@@ -113,7 +113,7 @@ There is no single agreed ayanamsa. Different schools pin the moment the two zod
 
 | Ayanamsa | Value on 1 January 2026 | Notes |
 |---|---|---|
-| **Lahiri (Chitrapaksha)** | **24°13′ (24.22°)** | The most widely used in India; the official ayanamsa of the Government of India (Calendar Reform Committee, 1957) and of the Rashtriya Panchang. Its reference is the star Chitra (Spica), placed at 180° sidereal longitude. **This is the ayanamsa used in this study — and the one used for Siva's chart in the 23 November 2026 reading.** |
+| **Lahiri (Chitrapaksha)** | **24°13′ (24.22°)** | The most widely used in India; the official ayanamsa of the Government of India (Calendar Reform Committee, 1957) and of the Rashtriya Panchang. Its reference is the star Chitra (Spica), placed at 180° sidereal longitude. **This is the ayanamsa used in this study.** |
 | **Krishnamurti (KP)** | about 24°07′–24°13′ | A small adjustment of Lahiri, used in the KP (Krishnamurti Paddhati) system. Only a few arc-minutes from Lahiri, so sign-level placements almost always agree |
 | **Raman** | about 22°47′–22°49′ (22.82°) | B. V. Raman's value, about 1½° smaller than Lahiri — enough to shift borderline placements |
 | **Fagan–Bradley** | about 24°52′–25°06′ | The Western sidereal value, not normally used in Jyotisha |
@@ -182,7 +182,7 @@ The pattern is worth learning, because it is regular:
 - **Qualities run movable, fixed, dual, and repeat four times.** Each sign is a unique pair: Mesha is movable fire, Vrishabha fixed earth, Mithuna dual air, and so on.
 - **Kalapurusha:** tradition pictures the twelve signs as the body of the cosmic person — Mesha the head, Vrishabha the face, Mithuna the arms, Karka the chest, Simha the upper belly, Kanya the waist, Tula the lower abdomen, Vrishchika the genitals, Dhanu the thighs, Makara the knees, Kumbha the calves, Meena the feet. This is a traditional image, not anatomy.
 
-**A note on Siva's chart, for orientation only:** his Lagna is **Tula** (Libra, air, movable, ruled by Venus) and his Moon is in **Meena** (Pisces, water, dual, ruled by Jupiter) — so his Vedic Moon sign is Meena, not the tropical sign a Western chart would give. That is the sidereal shift of §5 in one person's chart.
+**Orientation example:** a sidereal Lagna or Moon sign can differ from the tropical sign a Western chart would give. That difference is the sidereal shift of §5.
 
 ---
 
@@ -260,7 +260,7 @@ How it starts is the whole point of the nakshatra table above:
 2. **The balance at birth** is the unfinished fraction of that nakshatra: *(degrees of the nakshatra still to be crossed ÷ 13°20′) × the dasha lord's years*. If the Moon is 8° into a 13°20′ nakshatra ruled by a planet with a 10-year dasha, about 40% of that dasha remains — about 4 years.
 3. **Then the dashas follow in the fixed order** — Ketu → Venus → Sun → Moon → Mars → Rahu → Jupiter → Saturn → Mercury → back to Ketu — each subdivided into *antardashas* (sub-periods) ruled by the same nine in the same order.
 
-**Worked example, from Siva's own chart (already calculated, Lahiri, 23 November 2026):** his Moon is in **Uttara Bhadrapada**, whose lord is **Saturn** — so his first Vimshottari dasha was Saturn's, and the sequence after it ran in the fixed order above. The dasha timeline in his reading (Venus Mahadasha from 27 March 2024) follows from that starting point and the balance at his birth. The example is given so the rule can be seen working on a real chart, not as a fresh reading.
+**Hypothetical worked example:** if the Moon were in **Uttara Bhadrapada**, whose lord is **Saturn**, the first Vimshottari dasha would be Saturn's, followed by the fixed sequence above. The balance remaining depends on the Moon's exact position.
 
 Two things to keep in mind: other dasha systems exist in the tradition (Ashtottari, Yogini, Chara, and others named in the Brihat Parashara Hora Shastra), and Vimshottari is the most used, not the only one; and a dasha is a **season**, not a sentence — see §11.
 
@@ -293,7 +293,7 @@ The panchanga also lists sunrise and sunset, the Moon's rashi, and the day's aus
 These are genuine connections, not forced ones. Each is stated as a connection of ideas, not as proof of astrology.
 
 - **Gita 6.5–6.6 — the mind is the real instrument.** "One should lift oneself up by one's own self, and not let oneself sink; for the self alone is one's own friend, and the self alone is one's own enemy" (6.5, paraphrased; see the Gita Supersite and the public-domain translation on sacred-texts.com). Verse 6.6 adds: the self is a friend to one who has conquered it, and an enemy, like an outside foe, to one who has not. In a chart, the **Moon** is traditionally the significator of the mind — and the Gita's point is that the mind is not fixed by the chart: it is the thing you work on. A chart may describe a restless Moon; the Gita says the restlessness is yours to train. That is the correct order: the chart describes a tendency, the Gita assigns the responsibility.
-- **Gita 2.47 — action without clutching the fruit.** The verse in Siva's own bio. It is the answer to fatalism (§12): whatever season a dasha names, the teaching is to do the work that is yours, without demanding a particular fruit from it.
+- **Gita 2.47 — action without clutching the fruit.** The verse. It is the answer to fatalism (§12): whatever season a dasha names, the teaching is to do the work that is yours, without demanding a particular fruit from it.
 - **Isha Upanishad 6–7 — the Self in all beings.** "He who beholds all beings in the Self, and the Self in all beings, no longer hates anything" (mantra 6, paraphrased). The Upanishadic Self (*Atman*) is not a personality trait, and it is not in the chart.
 - **The chart describes tendencies; the Self is beyond them.** This is the most important cross-reference in this file, and it is stated plainly: a kundali describes the *personality* — body, mind, habits, the seasons of a life — in the language of the grahas, rashis and bhavas. The Upanishads say the Self is not the body, not the mind, not any of the things that change. Chandogya Upanishad 6.8.7, *tat tvam asi* — "That thou art" — says the Self is what you are underneath all of that. So a chart can be useful for self-knowledge in the ordinary sense, and it can never be a complete account of a person. Anyone who reads a chart as if it were the whole of a person has mistaken the map for the territory the Upanishads point to.
 - **Atharva Veda 19.7 — the nakshatras in the Veda itself.** The hymn names the nakshatras with blessings — twenty-eight, including Abhijit — which is why the 28th nakshatra appears in older lists (§9). The Veda knows the stars as a calendar and as a blessing; it does not cast horoscopes.
@@ -375,7 +375,7 @@ It can say "this season may be slow and steady" or "this season may be busy." It
 - **Nakshatra lists.** The standard working list is 27, beginning from Ashwini. The Vedanga Jyotisha and some older lists begin from Krittika, and Atharva Veda 19.7 names 28, including Abhijit. The 27 divisions are the same; the starting point and the 28th name are conventions, and Abhijit's use is mainly in muhurta, not in the Vimshottari sequence.
 - **Panchanga differences.** Abhijit is traditionally not used on Wednesdays in some panchang sources, and is used in others; the exact minute a tithi or nakshatra ends, and the weekday assignment of Rahu Kaal, Yamagandam and Gulika Kaal, differ between regional panchang traditions. Times must be taken from a panchanga for the place and date, not copied from another city.
 - **Dasha systems.** Vimshottari is the most widely used, not the only one. The Brihat Parashara Hora Shastra names many others (Ashtottari, Yogini, Chara, and more), and different schools prefer different ones. A dasha date from one system is not a fact in another.
-- **What has not been done here.** No verse-by-verse reading of the Brihat Parashara Hora Shastra has been attempted in this file — only its opening frame (Chapter 1, verses 1–6) and its structure. No chart has been cast or read here beyond the orientation example from Siva's already-calculated chart in §9. The astronomical facts (node positions, precession rate, eclipse geometry) are checkable against the sky; the interpretive claims are tradition, and are labelled as such throughout.
+- **What has not been done here.** No verse-by-verse reading of the Brihat Parashara Hora Shastra has been attempted in this file — only its opening frame (Chapter 1, verses 1–6) and its structure. No personal chart has been cast or read here. The astronomical facts (node positions, precession rate, eclipse geometry) are checkable against the sky; the interpretive claims are tradition, and are labelled as such throughout.
 
 ---
 
@@ -413,4 +413,4 @@ These are explanatory reference pages, not primary texts; they were used only to
 
 The next step, when Siva says to continue, is the working vocabulary in use: **how a chart is actually read** — Lagna and its lord, the strength of a graha (exaltation, debilitation, own sign, friendship), the main yogas, and how a dasha and a transit are weighed together — each with the same rule as this file: tradition labelled as tradition, astronomy labelled as astronomy, and no prediction presented as certain.
 
-*Companion files: `../REFERENCE_LIBRARY.md`, `../STUDY_PLAN.md` and `../TODO.md` in `~/workspace/vedic-knowledge/`; Siva's chart as calculated 23 November 2026 (Tula Lagna, Meena Moon, Uttara Bhadrapada) is the standing reference for worked examples.*
+*Companion files: `../REFERENCE_LIBRARY.md` and `../STUDY_PLAN.md`.*

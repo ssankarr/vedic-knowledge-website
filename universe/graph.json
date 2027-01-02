@@ -140,10 +140,9 @@
    "name": "Budha",
    "sanskrit": "बुध",
    "sources": [
-    "FOUNDATIONS.md §6",
-    "SIVA_CHART.md §3, §4.12 and §8.1"
+    "FOUNDATIONS.md §6"
    ],
-   "summary": "Mercury, traditionally signifying speech, learning, trade and wit. In the chart he is retrograde in Virgo in the 12th house, almost exactly at his traditional deepest exaltation, and his 17-year Vimshottari dasha ran from 28 Mar 2000 to 28 Mar 2017."
+   "summary": "Mercury, traditionally signifying speech, learning, trade and wit.."
   },
   {
    "deck": "Jyotisha",
@@ -153,10 +152,9 @@
    "name": "Chandra",
    "sanskrit": "चन्द्र",
    "sources": [
-    "FOUNDATIONS.md §6",
-    "SIVA_CHART.md §3 and §9.2"
+    "FOUNDATIONS.md §6"
    ],
-   "summary": "The Moon, the Earth's satellite among the nine grahas, traditionally signifying mind, mother and feeling. In the chart the Moon is in Pisces (Meena) in the 6th house, and Saturn's transit over it marks the peak phase of Sade Sati (29 Mar 2025-3 Jun 2027)."
+   "summary": "The Moon, the Earth's satellite among the nine grahas, traditionally signifying mind, mother and feeling.."
   },
   {
    "deck": "Itihasas",
@@ -286,10 +284,9 @@
    "name": "Guru",
    "sanskrit": "गुरु",
    "sources": [
-    "FOUNDATIONS.md §6",
-    "SIVA_CHART.md §3 and §6"
+    "FOUNDATIONS.md §6"
    ],
-   "summary": "Jupiter (Brihaspati), traditionally signifying wisdom, teachers, dharma, children and fortune. In the chart he stands in Gemini in the 9th house, ruling the 3rd and 6th houses for a Libra Lagna."
+   "summary": "Jupiter (Brihaspati), traditionally signifying wisdom, teachers, dharma, children and fortune.."
   },
   {
    "deck": "Itihasas",
@@ -418,10 +415,9 @@
    "name": "Ketu",
    "sanskrit": "केतु",
    "sources": [
-    "FOUNDATIONS.md §6",
-    "SIVA_CHART.md §3 and §8.1"
+    "FOUNDATIONS.md §6"
    ],
-   "summary": "The south (descending) lunar node, a mathematical point rather than a body, counted among the nine grahas as a shadow planet and always exactly 180 degrees from Rahu. In the chart he stands in Leo in the 11th house with the Sun, and his 7-year Vimshottari dasha ran from 28 Mar 2017 to 27 Mar 2024."
+   "summary": "The south (descending) lunar node, a mathematical point rather than a body, counted among the nine grahas as a shadow planet and always exactly 180 degrees from Rahu.."
   },
   {
    "deck": "Puranas",
@@ -489,10 +485,9 @@
    "name": "Mangala",
    "sanskrit": "मङ्गल",
    "sources": [
-    "FOUNDATIONS.md §6",
-    "SIVA_CHART.md §3 and §6"
+    "FOUNDATIONS.md §6"
    ],
-   "summary": "Mars, traditionally signifying energy, courage, drive and conflict. In the chart he stands in Virgo in the 12th house with Mercury, ruling the 2nd and 7th houses for a Libra Lagna."
+   "summary": "Mars, traditionally signifying energy, courage, drive and conflict.."
   },
   {
    "deck": "Puranas",
@@ -589,8 +584,7 @@
    "name": "Rahu",
    "sanskrit": "राहु",
    "sources": [
-    "FOUNDATIONS.md §6",
-    "SIVA_CHART.md §3 and §5"
+    "FOUNDATIONS.md §6"
    ],
    "summary": "The north (ascending) lunar node, a mathematical point rather than a body, counted among the nine grahas as a shadow planet and always exactly 180 degrees from Ketu. In myth the asura head cut off by Vishnu after drinking the nectar; in the chart he stands in Aquarius in the 5th house."
   },
@@ -680,10 +674,9 @@
    "name": "Shani",
    "sanskrit": "शनि",
    "sources": [
-    "FOUNDATIONS.md §6",
-    "SIVA_CHART.md §3, §5 and §9"
+    "FOUNDATIONS.md §6"
    ],
-   "summary": "Saturn, traditionally signifying discipline, delay, endurance and limits. In the chart he is the yogakaraka for a Libra Lagna (ruling the 4th and 5th houses), placed in the 3rd house, and his transit over the natal Moon is the peak of Sade Sati."
+   "summary": "Saturn, traditionally signifying discipline, delay, endurance and limits.."
   },
   {
    "deck": "Puranas",
@@ -710,10 +703,9 @@
    "name": "Shukra",
    "sanskrit": "शुक्र",
    "sources": [
-    "FOUNDATIONS.md §6",
-    "SIVA_CHART.md §3, §4.1 and §8.2"
+    "FOUNDATIONS.md §6"
    ],
-   "summary": "Venus, traditionally signifying love, beauty, comfort, partnership and the arts. In the chart he is the Lagna lord, sitting in the Lagna in his own sign Libra, and his 20-year Mahadasha runs from 27 Mar 2024 to 27 Mar 2044."
+   "summary": "Venus, traditionally signifying love, beauty, comfort, partnership and the arts.."
   },
   {
    "deck": "Upanishads",
@@ -768,10 +760,9 @@
    "sources": [
     "FOUNDATIONS.md §6",
     "RIG_VEDA.md §5.4",
-    "YAJUR_VEDA.md §2",
-    "SIVA_CHART.md §3"
+    "YAJUR_VEDA.md §2"
    ],
-   "summary": "The Sun, a star among the nine grahas, traditionally signifying soul, father, authority and vitality; the Rig Veda addresses about 35 hymns to him. In the chart he stands in Leo in the 11th house, and in tradition he revealed the White Yajur Veda to Yajnavalkya."
+   "summary": "The Sun, a star among the nine grahas, traditionally signifying soul, father, authority and vitality; the Rig Veda addresses about 35 hymns to him.."
   },
   {
    "deck": "Upanishads",
@@ -1086,24 +1077,6 @@
    "to": "bhagavata-purana"
   },
   {
-   "from": "budha",
-   "relation": "aspects",
-   "source": "SIVA_CHART.md §6 (Mercury in 12th aspects the 6th, where the Moon sits)",
-   "to": "chandra"
-  },
-  {
-   "from": "chandra",
-   "relation": "aspects",
-   "source": "SIVA_CHART.md §6 (Moon in 6th aspects the 12th, where Mars and Mercury sit; Moon and Mercury aspect each other)",
-   "to": "budha"
-  },
-  {
-   "from": "chandra",
-   "relation": "aspects",
-   "source": "SIVA_CHART.md §6 (Moon in 6th aspects the 12th, where Mars and Mercury sit)",
-   "to": "mangala"
-  },
-  {
    "from": "dasharatha",
    "relation": "is the father of",
    "source": "RAMAYANA.md §3.1–3.2 (Bala 1.18; Ayodhya 2.1–2.119)",
@@ -1258,24 +1231,6 @@
    "relation": "was placed on the banner of",
    "source": "MAHABHARATA.md §3.1 (Astika Parva; Adi Parva 30 / Ganguli Section XXXIV)",
    "to": "vishnu"
-  },
-  {
-   "from": "guru",
-   "relation": "aspects",
-   "source": "SIVA_CHART.md §6 (Jupiter in 9th aspects the 5th, where Rahu sits)",
-   "to": "rahu"
-  },
-  {
-   "from": "guru",
-   "relation": "aspects",
-   "source": "SIVA_CHART.md §6 (Jupiter in 9th aspects the 3rd, where Saturn sits)",
-   "to": "shani"
-  },
-  {
-   "from": "guru",
-   "relation": "aspects",
-   "source": "SIVA_CHART.md §6 (Jupiter in 9th aspects the 1st, where Venus sits)",
-   "to": "shukra"
   },
   {
    "from": "hanuman",
@@ -1438,12 +1393,6 @@
    "relation": "appears in",
    "source": "MAHABHARATA.md §1",
    "to": "mahabharata"
-  },
-  {
-   "from": "ketu",
-   "relation": "has as its dispositor",
-   "source": "SIVA_CHART.md §5 (Ketu in 11th, dispositor Sun)",
-   "to": "surya"
   },
   {
    "from": "krishna",
@@ -1632,18 +1581,6 @@
    "to": "ramayana"
   },
   {
-   "from": "mangala",
-   "relation": "aspects",
-   "source": "SIVA_CHART.md §6 (Mars in 12th aspects the 6th, where the Moon sits)",
-   "to": "chandra"
-  },
-  {
-   "from": "mangala",
-   "relation": "aspects",
-   "source": "SIVA_CHART.md §6 (Mars in 12th aspects the 3rd, where Saturn sits)",
-   "to": "shani"
-  },
-  {
    "from": "matsya",
    "relation": "appears in",
    "source": "DASHAVATARA.md §2 Stop 1 (Bhagavata 8.24) (verse to confirm)",
@@ -1753,12 +1690,6 @@
   },
   {
    "from": "rahu",
-   "relation": "has as its dispositor",
-   "source": "SIVA_CHART.md §5 (Rahu in 5th, dispositor Saturn)",
-   "to": "shani"
-  },
-  {
-   "from": "rahu",
    "relation": "was beheaded by",
    "source": "FOUNDATIONS.md §6 (myth: Rahu's head cut off by Vishnu after drinking the nectar)",
    "to": "vishnu"
@@ -1848,36 +1779,6 @@
    "to": "dhritarashtra"
   },
   {
-   "from": "shani",
-   "relation": "aspects",
-   "source": "SIVA_CHART.md §6 (Saturn in 3rd aspects the 12th, where Mars and Mercury sit)",
-   "to": "budha"
-  },
-  {
-   "from": "shani",
-   "relation": "transits over the natal Moon of in Sade Sati",
-   "source": "SIVA_CHART.md §9.2 (Saturn in sidereal Pisces 29 Mar 2025-3 Jun 2027, over Siva's natal Moon)",
-   "to": "chandra"
-  },
-  {
-   "from": "shani",
-   "relation": "aspects",
-   "source": "SIVA_CHART.md §6 (Saturn in 3rd aspects the 9th, where Jupiter sits)",
-   "to": "guru"
-  },
-  {
-   "from": "shani",
-   "relation": "aspects",
-   "source": "SIVA_CHART.md §6 (Saturn in 3rd aspects the 12th, where Mars and Mercury sit)",
-   "to": "mangala"
-  },
-  {
-   "from": "shani",
-   "relation": "aspects",
-   "source": "SIVA_CHART.md §6 (Saturn in 3rd aspects the 5th, where Rahu sits)",
-   "to": "rahu"
-  },
-  {
    "from": "shiva",
    "relation": "appears in",
    "source": "GARUDA.md §2",
@@ -1906,12 +1807,6 @@
    "relation": "is a principal deity of",
    "source": "SAMA_VEDA.md §1 Overview and §2.1 (Pavamana Kanda, SV 467-585)",
    "to": "samaveda"
-  },
-  {
-   "from": "surya",
-   "relation": "aspects",
-   "source": "SIVA_CHART.md §6 (Sun in 11th aspects the 5th, where Rahu sits)",
-   "to": "rahu"
   },
   {
    "from": "surya",

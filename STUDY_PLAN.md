@@ -49,7 +49,7 @@ title: "Study Plan — Vedic Hindu Sanatana"
 
 ### Stage 3 — Jyotisha foundations
 
-**Why third:** Divya asked for Vedic astrology and already has a calculated chart (23 Nov 2026: Tula Lagna, Meena Moon, Venus Mahadasha from 27 Mar 2024, Sade Sati peak). Foundations first, interpretation second — so future readings can be checked against the texts instead of taken on trust.
+**Why third:** Foundations first, interpretation second — so any future reading can be checked against the texts instead of taken on trust.
 
 **What to cover, in this order:**
 1. **Vocabulary:** grahas, rashis, bhavas, nakshatras, Lagna, ayanamsa (Lahiri — the one used for her chart).
@@ -61,7 +61,7 @@ title: "Study Plan — Vedic Hindu Sanatana"
 
 **Sources:** BPHS (Santhanam / Sharma / Kapoor translations — summarise, do not quote at length); Phaladeepika; the Jyotisha guides in REFERENCE_LIBRARY.md §6.
 **Done when:** You can explain, from your own chart, what a mahadasha is, what Sade Sati is, and what a yoga is — with the textual basis for each.
-**Status:** Started — Divya's chart, dasha timeline and Sade Sati are already calculated (23 Nov 2026). The textual study behind them has not yet been done.
+**Status:** Started — textual Jyotisha study is in progress; personal chart material is kept private.
 
 ### Stage 4 — The Vedas: an overview
 

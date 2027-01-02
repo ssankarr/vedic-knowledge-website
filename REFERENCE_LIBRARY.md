@@ -229,7 +229,7 @@ title: "Vedic Hindu Sanatana — Reference Library"
 ### 6.2 Foundations
 
 - **Vedanga Jyotisha** (attributed to Lagadha) — the oldest surviving Jyotisha text; short (a few dozen verses, in Rigvedic and Yajurvedic recensions). It was written to time Vedic sacrifice — the original purpose of Jyotisha. Do not treat it as a natal-chart manual.
-- **The sidereal zodiac:** Jyotisha uses the sidereal (nirayana) zodiac, which today sits about 24° behind the Western tropical zodiac. The difference is the **ayanamsa**. The most widely used ayanamsa is **Lahiri** (c. 23°–24° in 2026; the exact value depends on the date). Other ayanamsas (e.g. Raman, Krishnamurti) give slightly different positions and can change a borderline Moon sign or nakshatra. Always name the ayanamsa used — Divya's chart (calculated 23 Nov 2026) used **Lahiri**, via Swiss Ephemeris.
+- **The sidereal zodiac:** Jyotisha uses the sidereal (nirayana) zodiac, which today sits about 24° behind the Western tropical zodiac. The difference is the **ayanamsa**. The most widely used ayanamsa is **Lahiri** (c. 23°–24° in 2026; the exact value depends on the date). Other ayanamsas (e.g. Raman, Krishnamurti) give slightly different positions and can change a borderline Moon sign or nakshatra. Always name the ayanamsa used; this library uses **Lahiri**.
 - **Grahas (nine):** Sun (Surya), Moon (Chandra), Mars (Mangala), Mercury (Budha), Jupiter (Guru / Brihaspati), Venus (Shukra), Saturn (Shani), Rahu (north node), Ketu (south node). Rahu and Ketu are mathematical points (the Moon's nodes), not physical planets — say so when explaining them.
 - **Rashis (12 signs) and bhavas (12 houses):** Whole-sign houses counted from the Lagna (ascendant) are the standard in the Parashari system used here.
 - **Nakshatras (27 lunar mansions):** Each 13°20′ of the zodiac; the Moon's nakshatra at birth fixes the starting Vimshottari dasha.
@@ -269,7 +269,7 @@ title: "Vedic Hindu Sanatana — Reference Library"
 - **Definition:** Saturn transiting the sign immediately **before** the natal Moon sign (12th from Moon), then the **Moon sign itself**, then the sign **after** it (2nd from Moon). Three signs × ~2.5 years each ≈ 7.5 years.
 - **Phases (traditional reading):** Rising (12th from Moon — expenditure, withdrawal, background change); Peak (on the Moon — the mind, responsibility, sober self-assessment); Setting (2nd from Moon — resources, speech, family, rebuilding).
 - **What it is not:** Not a curse, and not the same as a Western "Saturn return" (Saturn returning to its natal position). Its effect in tradition depends on Saturn's dignity and lordship in the chart, the Moon's strength, the running dasha, and supporting yogas — not on the label alone.
-- **Current example (for context, not a prediction):** Saturn entered sidereal Pisces on 29 March 2025 and remains there until 3 June 2027 (with a return to Pisces in late 2027). Moon signs in Sade Sati during that period: Aquarius (setting phase), Pisces (peak), Aries (rising). Divya's natal Moon is in Pisces (Meena), so she is in the peak phase in this period — already recorded in her chart notes of 23 Nov 2026.
+- **Current example (for context, not a prediction):** Saturn entered sidereal Pisces on 29 March 2025 and remains there until 3 June 2027 (with a return to Pisces in late 2027). Moon signs in Sade Sati during that period: Aquarius (setting phase), Pisces (peak), Aries (rising).
 
 ### 6.6 Yogas, transits and Panchanga — the minimum vocabulary
 
@@ -316,7 +316,7 @@ title: "Vedic Hindu Sanatana — Reference Library"
 - **Verse-by-verse coverage** of the Gita, Upanishads or Puranas — this file is a map, not a commentary. Add verses one at a time, with edition and commentator named.
 - **Full Purana studies** — completed 28 Nov 2026: all 18 Mahapuranas plus Ramayana and Mahabharata in depth, in `puranas/` (4,173 lines total; see AUDIT.md for the cross-check). The earlier note that only Bhagavata, Vishnu and Markandeya were well covered no longer applies.
 - **Sama and Atharva Veda detail** — Samhita contents are summarised only in outline; the Brahmanas and Aranyakas are named, not summarised.
-- **Jyotisha worked examples** — no chart is interpreted here except the already-recorded facts of Divya's own chart (23 Nov 2026). New charts need fresh calculation with a named ayanamsa.
+- **Jyotisha worked examples** — no personal chart is interpreted here. Any chart calculation needs a named ayanamsa.
 - **Regional and sampradaya variation** — Tamil, Bengali, Marathi and other regional traditions, and the differences between Advaita / Vishishtadvaita / Dvaita / Gaudiya / Shaiva / Shakta readings, are noted where they matter but not covered systematically.
 - **Dates** — composition dates for most texts are scholarly estimates with wide ranges; this file gives ranges or says "debated" rather than inventing a year.
 
